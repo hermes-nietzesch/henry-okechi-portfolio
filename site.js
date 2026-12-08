@@ -120,9 +120,10 @@
     });
   }
 
-  // Accessible Work Page Filters
+  // Accessible Work Page Filters (supports tier filtering & tier section headers)
   const filterBtns = [...document.querySelectorAll('[data-filter]')];
   const workItems = [...document.querySelectorAll('[data-work-item]')];
+  const tierSections = [...document.querySelectorAll('[data-tier-section]')];
   if (filterBtns.length && workItems.length) {
     function applyFilter(code) {
       filterBtns.forEach((b) => {
@@ -135,12 +136,17 @@
         const show =
           code === 'all' ||
           (code === 'live' && item.dataset.live === 'true') ||
+          item.dataset.tier === code ||
           item.dataset.category === code;
         item.hidden = !show;
         if (show) {
           count += 1;
           item.classList.add('is-in');
         }
+      });
+      tierSections.forEach((sec) => {
+        const anyVisible = [...sec.querySelectorAll('[data-work-item]')].some((el) => !el.hidden);
+        sec.hidden = !anyVisible;
       });
       const countEl = document.querySelector('[data-result-count]');
       if (countEl) {

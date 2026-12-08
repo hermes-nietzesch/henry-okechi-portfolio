@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#10131A">
-  <meta name="description" content="An AI career-direction web application combining conversational assessment, personalized pathways, skill-gap diagnostics, and serverless Anthropic &amp; Airtable functions.">
+  <meta name="description" content="A conversational AI career-direction codebase integrating Netlify serverless functions, the Anthropic API, and Airtable persistence.">
   <meta property="og:title" content="Hodos — Case Study — Henry Okechi">
-  <meta property="og:description" content="An AI career-direction web application combining conversational assessment, personalized pathways, skill-gap diagnostics, and serverless Anthropic &amp; Airtable functions.">
+  <meta property="og:description" content="A conversational AI career-direction codebase integrating Netlify serverless functions, the Anthropic API, and Airtable persistence.">
   <meta property="og:type" content="website">
   <title>Hodos — Case Study — Henry Okechi</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -24,7 +24,7 @@
     </a>
     <div class="nav-right">
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../work.html" aria-current="page">Work</a><a href="../about.html">About</a><a href="../index.html#experience">Experience</a><a href="../contact.html">Contact</a>
+        <a href="../index.html">Home</a><a href="../work.html" aria-current="page">Projects</a><a href="../research.html">Research Lab</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf" download>CV</a>
       </nav>
       <button type="button" class="theme-btn" data-theme-toggle aria-label="Toggle reading theme" aria-pressed="false">◐</button>
       <button type="button" class="nav-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
@@ -33,11 +33,11 @@
 </header>
 <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer>
   <nav aria-label="Mobile navigation">
-    <a href="../index.html">Overview</a><a href="../work.html">Work</a><a href="../about.html">About</a><a href="../index.html#experience">Experience</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf">Curriculum Vitae (PDF)</a>
+    <a href="../index.html">Home</a><a href="../work.html">Projects</a><a href="../research.html">Research Lab</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf" download>CV</a>
   </nav>
   <div class="mobile-drawer-foot">
     <span>enryvanie@gmail.com</span>
-    <span>t.me/enryvanie · @Vanieofweb3</span>
+    <span>github.com/hermes-nietzesch · t.me/enryvanie</span>
   </div>
 </div>
 
@@ -45,10 +45,10 @@
     
 <section class="band-obsidian page-header" style="padding-bottom:44px">
   <div class="container">
-    <a class="btn-link" href="../work.html" style="margin-bottom:28px;color:var(--champagne)">← Back to Selected Work</a>
-    <div class="eyebrow" style="display:flex">08 — AI / CAREER TECHNOLOGY</div>
+    <a class="btn-link" href="../work.html" style="margin-bottom:28px;color:var(--champagne)">← Back to Projects</a>
+    <div class="eyebrow" style="display:flex">08 — Additional Engineering · SERVERLESS AI / CAREER TECH</div>
     <h1>Hodos<em>.</em></h1>
-    <p>An AI career-direction web application combining conversational assessment, personalized pathways, skill-gap diagnostics, and serverless Anthropic &amp; Airtable functions.</p>
+    <p>A conversational AI career-direction codebase integrating Netlify serverless functions, the Anthropic API, and Airtable persistence.</p>
   </div>
 </section>
 
@@ -56,8 +56,8 @@
   <div class="container">
     
     <div class="case-hero-media" id="media-player">
-      <img src="../assets/images/art-hodos.jpg" alt="Hodos — AI Career Direction &amp; Skill Mapping">
-      <div class="case-caption">CONCEPTUAL EDITORIAL PLATE · SOURCE ON GITHUB — Editorial visual plate representing Hodos&#x27;s guided AI career-pathway architecture (codebase inspected on GitHub).</div>
+      <img src="../assets/images/art-hodos.jpg" alt="Hodos — Serverless AI Career-Direction Web Application">
+      <div class="case-caption">EDITORIAL CONCEPT PLATE · SOURCE ON GITHUB — Conceptual visual plate representing Hodos&#x27;s serverless AI career-pathway architecture (source inspected on GitHub).</div>
     </div>
 
   </div>
@@ -67,38 +67,40 @@
   <div class="container">
     <div class="case-layout">
       <div class="case-prose">
+        
+
         <h2>Overview</h2>
-        <p>Hodos is built for people entering the AI economy who want clarity on where their existing strengths fit. A guided conversational assessment routes through serverless Netlify Functions calling the Anthropic API to generate tailored career pathways, skill-gap breakdowns, and starter projects, persisted in Airtable.</p>
+        <p>Hodos guides users through a conversational assessment that calls serverless Netlify Functions backed by the Anthropic API to synthesize personalized career pathways, skill-gap diagnostics, and starter project ideas, persisted in Airtable.</p>
 
         <h2>The Problem</h2>
-        <p>Generic career advice ignores individual backgrounds, actionable skill gaps, and locally relevant opportunities in fast-moving AI markets.</p>
+        <p>Generic career guidance rarely adapts to an individual&#x27;s existing strengths, skill gaps, or local economic opportunities.</p>
 
         <h2>Product Concept</h2>
-        <p>Guide users through a lightweight multi-step web assessment (index, assessment, results) backed by structured Claude prompts and Airtable persistence.</p>
+        <p>Pair a lightweight multi-page web assessment (index, assessment, results) with serverless Claude prompting and structured Airtable storage.</p>
 
         <h2>Approach &amp; Implementation</h2>
-        <p>Implemented the frontend flow in HTML, CSS, and JavaScript connected to serverless Netlify Functions integrating the Anthropic API and Airtable.</p>
+        <p>Built the frontend in HTML, CSS, and JavaScript connected to Netlify Functions integrating the Anthropic API and Airtable.</p>
 
         <h2>Key Features</h2>
         <ul class="editorial-list">
-          <li>Conversational strengths and career-direction assessment workflow</li><li>Serverless Netlify Functions orchestrating Anthropic Claude API calls</li><li>AI-generated personalized direction summaries, skill-gap diagnostics, and starter project ideas</li><li>Airtable integration for structured assessment persistence</li>
+          <li>Conversational career-strengths assessment workflow</li><li>Serverless Netlify Functions orchestrating Anthropic Claude API calls</li><li>Personalized pathway summaries, skill-gap breakdowns, and starter project suggestions</li><li>Airtable persistence for structured assessment records</li>
         </ul>
 
         <h2>Challenges &amp; Decisions</h2>
-        <p>Keeping the frontend dependency-free while isolating Anthropic API keys inside Netlify Functions created a fast, auditable serverless architecture.</p>
+        <p>Isolating API keys inside Netlify Functions while keeping the frontend lightweight created a clean, auditable serverless pipeline.</p>
 
         <h2>Outcome &amp; Current Status</h2>
-        <p>Functional codebase published publicly on GitHub (hermes-nietzesch/hodos-site); public deployment pending.</p>
+        <p>Functional codebase published publicly on GitHub (hermes-nietzesch/hodos-site); public deployment not yet active.</p>
 
         
       </div>
 
       <aside class="case-aside" aria-label="Project metadata">
         <dl>
+          <dt>Tier</dt>
+          <dd>Additional Engineering</dd>
           <dt>Status</dt>
           <dd>Functional Codebase</dd>
-          <dt>Category</dt>
-          <dd>AI / CAREER TECHNOLOGY</dd>
           <dt>My Role</dt>
           <dd>Product &amp; Application Development</dd>
           <dt>Year</dt>
@@ -107,14 +109,14 @@
           <dd>HTML / CSS / JavaScript · Netlify Functions · Anthropic API · Airtable</dd>
         </dl>
         <div class="case-aside-actions">
-          <a class="btn-primary" href="https://github.com/hermes-nietzesch/hodos-site" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a><a class="btn-link" href="../contact.html">Discuss a Similar Build <span class="arrow">→</span></a>
+          <a class="btn-primary" href="https://github.com/hermes-nietzesch/hodos-site" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a><a class="btn-link" href="../contact.html">Discuss Collaboration <span class="arrow">→</span></a>
         </div>
       </aside>
     </div>
 
     <div class="case-nav">
-      <a class="btn-link" href="naija-undead.html">← 07 Naija Undead</a>
-      <a class="btn-link" href="medforge.html">09 MedForge AI →</a>
+      <a class="btn-link" href="project-mucci.html">← 07 Project Mucci</a>
+      <a class="btn-link" href="kasala.html">09 Kasala →</a>
     </div>
   </div>
 </section>
@@ -126,9 +128,9 @@
     
     <div class="closing-spread reveal">
       <div>
-        <div class="eyebrow">Contact</div>
-        <h2 class="closing-headline">Have something ambitious <em>in mind?</em></h2>
-        <p class="closing-copy">I'm open to thoughtful collaborations, remote roles, and meaningful challenges across AI, healthcare, product engineering, and Web3 ecosystems.</p>
+        <div class="eyebrow">07 · Collaboration &amp; Contact</div>
+        <h2 class="closing-headline">Let's build reliable <em>medical &amp; AI systems.</em></h2>
+        <p class="closing-copy">Open to medical AI evaluation and training roles, open-source clinical education research collaborations, and thoughtful engineering teams working at the intersection of medicine, AI, and human-computer interaction.</p>
         <div class="oversized-email-wrap">
           <a class="oversized-email" href="mailto:enryvanie@gmail.com">enryvanie@gmail.com</a>
           <button type="button" class="btn-primary" data-copy-email>Copy Email Address</button>
@@ -147,21 +149,21 @@
           </div>
         </dl>
         <nav class="closing-dir-list" aria-label="Direct contact channels">
-          <a class="closing-dir-row" href="https://t.me/enryvanie" target="_blank" rel="noopener noreferrer">
-            <span>Telegram (@enryvanie)</span>
-            <span>Direct Message ↗</span>
+          <a class="closing-dir-row" href="https://github.com/hermes-nietzesch" target="_blank" rel="noopener noreferrer">
+            <span>GitHub (hermes-nietzesch)</span>
+            <span>Repositories ↗</span>
           </a>
           <a class="closing-dir-row" href="https://www.linkedin.com/in/henry-okechi-b20283422" target="_blank" rel="noopener noreferrer">
             <span>LinkedIn</span>
             <span>Profile ↗</span>
           </a>
+          <a class="closing-dir-row" href="https://t.me/enryvanie" target="_blank" rel="noopener noreferrer">
+            <span>Telegram (@enryvanie)</span>
+            <span>Direct Message ↗</span>
+          </a>
           <a class="closing-dir-row" href="https://x.com/Vanieofweb3" target="_blank" rel="noopener noreferrer">
             <span>X (@Vanieofweb3)</span>
-            <span>Social ↗</span>
-          </a>
-          <a class="closing-dir-row" href="https://github.com/hermes-nietzesch" target="_blank" rel="noopener noreferrer">
-            <span>GitHub (hermes-nietzesch)</span>
-            <span>Repositories ↗</span>
+            <span>Updates ↗</span>
           </a>
           <a class="closing-dir-row" href="../assets/Henry_Okechi_CV.pdf" download>
             <span>Curriculum Vitae (PDF)</span>
@@ -176,7 +178,7 @@
     </div>
 
     <div class="site-footer-bar">
-      <span>© <span data-year>2026</span> Henry Okechi — Medicine, AI, Product &amp; Web3</span>
+      <span>© <span data-year>2026</span> Henry Okechi — Physician &amp; AI Systems Builder</span>
       <span>Nigeria · Remote Worldwide (UTC+1)</span>
     </div>
   </div>

@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "medforge-offline-evaluation",
+    "index": "R-01",
+    "title": "Source-Grounded Medical Education & Reproducible Offline Evaluation",
+    "project_name": "MedForge AI (v0.1.0-alpha.1)",
+    "domain": "MEDICAL AI / EVALUATION ARCHITECTURE",
+    "publish_status": "published",
+    "status_label": "Open-Source Alpha · v0.1.0-alpha.1",
+    "year": "2026",
+    "summary": "Investigating how an offline-first, provider-independent medical education framework can enforce deterministic citation provenance, explainable mastery uncertainty, and auditable validation boundaries without conflating passing software tests with clinical validity.",
+    "research_question": "Can a modular medical education AI architecture enforce strict document-level source grounding, answer-key isolation, explainable mastery estimation, and reproducible evaluation entirely offline—while making unverified clinical and learning-efficacy boundaries impossible to hide?",
+    "hypothesis": "Separating deterministic knowledge provenance, assessment administration, Beta-Bernoulli mastery modeling, and server-only AI provider orchestration into strictly isolated workspace packages reduces silent citation fabrication and exposes exact validation gaps before any live model or human study is run.",
+    "methodology": "Engineered a 13-workspace TypeScript monorepo (@medforge/*) with zero-credential offline execution by default (MockAIProvider), deterministic UTF-16 span & SHA-256 provenance verification, lexical BM25 retrieval benchmarks, synthetic assessment and adaptive-learner invariant suites, a 10-category offline adversarial hallucination suite, and an explicit 11-level validation taxonomy.",
+    "technical_architecture": "Modular npm workspaces separating pure browser-safe contracts and engines (@medforge/schemas, core, knowledge, assessment, adaptive, providers, evaluation) from server-only isolation packages (knowledge-server with isolated pdfjs-dist worker threads, assessment-server with answer-key isolated stores, adaptive-server, and providers-server for opt-in Anthropic, OpenAI, and Gemini adapters) behind a Hono API and React 19 / Vite 8 reference UI.",
+    "experimental_results": "Offline software verification at v0.1.0-alpha.1: 173 automated tests passing across 13 workspaces; 45 offline developer examples passing; synthetic BM25 retrieval benchmark (8 synthetic docs, 11 chunks, 10 queries) scored Precision@3 37.5%, Recall@3 75%, MRR 68.75%, and 100% zero-relevance true negative rate; 36/36 synthetic assessment quality cases passing; 33/33 synthetic adaptive invariant cases passing; 13/13 offline adversarial hallucination and sequencing checks passing; 64 original multi-specialty synthetic cases structurally verified with 0 billable API requests.",
+    "limitations": "Zero external medical-educator reviews completed (0/64 dataset cases reviewed; medicallyReviewed: false). Not a medical device, clinical decision-support system, or diagnostic tool (clinicallyValidated: false). No human learning efficacy proven (humanLearningEfficacyProven: false). Live AI provider benchmarks (Anthropic, OpenAI, Gemini) are explicitly marked not-run in offline CI. Lexical BM25 retrieval exhibits known limitations on medical abbreviations, synonyms, and negation. Server stores are single-instance in-memory.",
+    "current_status": "Open-source alpha pre-release (v0.1.0-alpha.1, Apache 2.0) published on GitHub with reproducible npm run evaluate reports (JSON/Markdown/CSV) and documented Sprint 5 architecture.",
+    "future_directions": "Independent external medical-educator review of the 64-case reference dataset, persistent storage and multi-user authentication, budgeted comparative evaluations across live AI providers, psychometric calibration, and voluntary non-clinical educational pilot studies.",
+    "supporting_artifacts": [
+      { "label": "MedForge AI Repository (v0.1.0-alpha.1)", "url": "https://github.com/hermes-nietzesch/Medforge", "note": "Apache 2.0 monorepo" },
+      { "label": "MedForge AI Case Study", "url": "projects/medforge.html", "note": "Genuine screenshots & architecture" },
+      { "label": "Validation Limitations Doc", "url": "https://github.com/hermes-nietzesch/Medforge/blob/main/docs/VALIDATION_LIMITATIONS.md", "note": "Explicit non-claims" }
+    ],
+    "pending_evidence": [
+      "Independent external medical-educator review completion (>0/64 cases)",
+      "Budgeted comparative live-provider evaluation runs (Anthropic, OpenAI, Gemini)",
+      "Non-clinical human usability and learning-retention pilot data"
+    ]
+  },
+  {
+    "slug": "vision-to-motion-engine",
+    "index": "R-02",
+    "title": "Vision-to-Motion Engine",
+    "project_name": "Vision-to-Motion Engine",
+    "domain": "COMPUTER VISION / MOTION MODELING",
+    "publish_status": "published-ongoing",
+    "status_label": "Ongoing · Unpublished Experimental Project",
+    "year": "2026 — Ongoing",
+    "summary": "An ongoing, unpublished experimental research effort investigating structured mappings from visual inputs to coherent motion representations. No public repository, benchmarks, or medical applications are claimed.",
+    "research_question": "How can visual observations be structured into controllable, temporally consistent motion representations within lightweight experimental pipelines?",
+    "hypothesis": "Working hypothesis under internal exploration; formal falsifiable claims are deferred until controlled experimental protocols and baseline datasets are finalized.",
+    "methodology": "Iterative exploratory prototyping and architecture exploration. Formal evaluation datasets, baseline comparisons, and reproducible protocols are not yet published.",
+    "technical_architecture": "Experimental internal pipeline under active iteration; architectural specifications are unpublished and subject to change.",
+    "experimental_results": "No published experimental results or benchmarks are available at this stage. Performance metrics are intentionally omitted until reproducible evaluation is complete.",
+    "limitations": "Ongoing unpublished experimental project. No public source repository exists at present, no benchmark performance is claimed, and no medical, diagnostic, or clinical applications are claimed or validated.",
+    "current_status": "Active internal exploration (unpublished). Entry maintained in the Research Lab to document active inquiry transparently without premature claims.",
+    "future_directions": "Define a reproducible experimental benchmark, isolate failure modes, and publish an open technical write-up or artifact only once measurable results exist.",
+    "supporting_artifacts": [
+      { "label": "Project Summary Entry", "url": "projects/vision-to-motion-engine.html", "note": "Scope & non-claims" }
+    ],
+    "pending_evidence": [
+      "Formal research question refinement and evaluation protocol",
+      "Technical architecture diagram and reproducible repository (when ready to publish)",
+      "Quantitative baseline results and documented failure-mode analysis"
+    ]
+  },
+  {
+    "slug": "axiom-academy",
+    "index": "R-03",
+    "title": "AXIOM Academy — Structured Learning Systems Architecture",
+    "project_name": "AXIOM Academy",
+    "domain": "LEARNING SYSTEMS / INSTRUCTIONAL DESIGN",
+    "publish_status": "published-evolving",
+    "status_label": "Evolving Learning Systems Project",
+    "year": "2026 — Evolving",
+    "summary": "An evolving learning systems project exploring structured curriculum design, prerequisite sequencing, and clear technical instruction. Educational efficacy has not been empirically established.",
+    "research_question": "How can structured instructional sequences, concept decomposition, and active-recall checkpoints make complex technical and interdisciplinary subjects more legible for self-directed learners?",
+    "hypothesis": "Explicit prerequisite mapping paired with clear conceptual scaffolding and active-recall checkpoints may reduce cognitive overload compared to unstructured self-study, pending empirical testing.",
+    "methodology": "Iterative curriculum structuring, learning-workflow design, and software-assisted instructional prototyping informed by prior educational communication and active-recall tooling.",
+    "technical_architecture": "Evolving modular learning-system architecture currently in iterative design; full system specification and public platform artifacts are still under development.",
+    "experimental_results": "No controlled cohort studies or empirical learning-gain benchmarks have been conducted. Educational efficacy is explicitly not claimed.",
+    "limitations": "Evolving project in active development. Established educational efficacy, completion improvements, and validated assessment outcomes are not claimed.",
+    "current_status": "Active design and curriculum architecture iteration.",
+    "future_directions": "Complete core learning modules, publish structured instructional prototypes, and run transparent learner usability feedback loops before making efficacy claims.",
+    "supporting_artifacts": [
+      { "label": "Project Summary Entry", "url": "projects/axiom-academy.html", "note": "Current scope & limitations" }
+    ],
+    "pending_evidence": [
+      "Published curriculum blueprint or public demo URL",
+      "Documented technical stack and system architecture overview",
+      "Structured learner usability notes or pilot evaluation data"
+    ]
+  },
+  {
+    "slug": "azarun-character-consistency",
+    "index": "R-04",
+    "title": "Cross-Shot Character Consistency in Generative Video Pipelines",
+    "project_name": "Azarun (azarun_god_v1 LoRA)",
+    "domain": "APPLIED GENERATIVE AI / MODEL TRAINING",
+    "publish_status": "published",
+    "status_label": "Applied Experiment · Artifacts Published",
+    "year": "2026",
+    "summary": "Applied GPU model-training experiment testing whether custom LoRA weights trained on Runpod infrastructure can preserve protagonist facial identity and costume details across multi-shot generative video workflows.",
+    "research_question": "Does training custom character-specific LoRA checkpoints prior to image-to-video synthesis meaningfully reduce protagonist identity drift across dramatic lighting and camera-angle changes?",
+    "hypothesis": "Anchoring keyframe generation on custom Runpod-trained LoRA weights (azarun_god_v1) improves qualitative cross-shot continuity compared to zero-shot text prompting across heterogeneous video generators.",
+    "methodology": "Curated multi-angle character datasets, trained iterative LoRA checkpoints (azarun_god_v1) on Runpod GPU infrastructure, inspected checkpoint outputs qualitatively across lighting conditions, and animated selected keyframes using Kling AI and Seedance.",
+    "technical_architecture": "Runpod GPU LoRA training workflow (safetensors checkpoints) feeding static keyframe synthesis, followed by image-to-video motion direction in Kling AI and Seedance with prompt orchestration via Gemini and ChatGPT.",
+    "experimental_results": "Qualitative visual inspection across independent keyframes and four rendered MP4 sequences demonstrates preserved facial geometry, braids, pauldrons, obsidian armor markings, and weapon silhouette. Formal quantitative identity metrics (e.g., ArcFace or CLIP cosine similarity) have not been computed.",
+    "limitations": "Evaluated qualitatively via visual inspection only; no automated identity-similarity benchmark or controlled A/B human rater study was performed. Purely creative/media application with no medical relevance.",
+    "current_status": "Completed initial trailer sequence and LoRA checkpoint suite; four playable MP4 clips and side-by-side LoRA renders are embedded on the Azarun case study page.",
+    "future_directions": "Add automated face/identity embedding similarity checks across checkpoints and evaluate newer image-to-video temporal consistency models.",
+    "supporting_artifacts": [
+      { "label": "Azarun Playable Reel & LoRA Gallery", "url": "projects/azarun.html", "note": "4 MP4 clips & consistency plates" }
+    ],
+    "pending_evidence": [
+      "Optional quantitative embedding-similarity scores across LoRA checkpoints"
+    ]
+  }
+]
