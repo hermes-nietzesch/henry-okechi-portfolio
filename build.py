@@ -290,6 +290,8 @@ def render_media_inner(p: dict, prefix: str = "") -> str:
         frame_cls += " is-ui"
     elif p.get("image_style") == "framed-portrait":
         frame_cls += " is-portrait"
+    elif p.get("image_style") == "app-contain":
+        frame_cls += " is-app-contain"
     img_src = f"{prefix}{e(p['image'])}"
     return f"""
     <div class="{frame_cls}">
@@ -422,7 +424,10 @@ home_body = f"""
       <div>
         <h1 class="hero-headline hero-stagger-2">Physician &amp; AI <em>Systems Builder.</em></h1>
         <p class="hero-sub hero-stagger-3">
-          Building intelligent systems at the intersection of medicine, artificial intelligence and human-computer interaction. Medicine is the foundation. Artificial intelligence is the primary technical discipline. Engineering is the means of implementation.
+          I'm Henry Okechi, a physician building AI systems for medical education, reliable machine intelligence and human-computer interaction.
+        </p>
+        <p class="hero-sub hero-stagger-3">
+          My work explores how intelligent systems can understand, teach and augment human knowledge.
         </p>
         <div class="hero-actions hero-stagger-4">
           <a class="btn-primary" href="#medical-systems">Explore Medical AI Systems →</a>
@@ -447,7 +452,7 @@ home_body = f"""
     <div class="hero-bottom hero-stagger-4">
       <div class="hero-stat">
         <small>Clinical Foundation</small>
-        <span>MBBS · Medical Doctor</span>
+        <span>MBBS · Licensed Medical Doctor</span>
       </div>
       <div class="hero-stat">
         <small>Flagship Framework</small>
@@ -554,7 +559,7 @@ home_body = f"""
           <h3>Bachelor of Medicine, Bachelor of Surgery</h3>
           <span>Ebonyi State University College of Health Sciences</span>
         </div>
-        <p class="timeline-desc">Medical degree (MBBS) providing the clinical foundation for medical AI evaluation, healthcare UX, and educational system design. Additional technical certifications: IBM Watson AI, Google IT Support, IT Security.</p>
+        <p class="timeline-desc">Licensed medical doctor (MBBS) providing the clinical foundation for medical AI evaluation, healthcare UX, and educational system design. Additional technical certifications: IBM Watson AI, Google IT Support, IT Security.</p>
       </div>
       {''.join(f'''
       <div class="timeline-row reveal">
@@ -806,7 +811,7 @@ about_body = f"""
       <dl class="about-facts">
         <div><dt>Name</dt><dd>Dr. Henry Okechi</dd></div>
         <div><dt>Identity</dt><dd>Physician &amp; AI Builder</dd></div>
-        <div><dt>Degree</dt><dd>MBBS (EBSU)</dd></div>
+        <div><dt>Degree</dt><dd>MBBS · Licensed MD</dd></div>
         <div><dt>Location</dt><dd>Nigeria (Remote · UTC+1)</dd></div>
         <div><dt>Languages</dt><dd>EN · RU (B1) · FR (A2)</dd></div>
         <div><dt>Direct</dt><dd><a href="mailto:enryvanie@gmail.com">enryvanie@gmail.com</a></dd></div>
@@ -821,7 +826,7 @@ about_body = f"""
     <div class="intro-prose">
       <div class="eyebrow">Background</div>
       <h2 class="section-title" style="margin-bottom:28px">Clinical rigor applied to <em>AI software architecture.</em></h2>
-      <p>I completed my Bachelor of Medicine, Bachelor of Surgery (MBBS) at Ebonyi State University College of Health Sciences. Medical training shapes how I approach artificial intelligence: accuracy cannot be hand-waved, provenance must be inspectable, and software verification must never be conflated with clinical validation.</p>
+      <p>I completed my Bachelor of Medicine, Bachelor of Surgery (MBBS) at Ebonyi State University College of Health Sciences and am a licensed medical doctor. Medical training shapes how I approach artificial intelligence: accuracy cannot be hand-waved, provenance must be inspectable, and software verification must never be conflated with clinical validation.</p>
       <p>That principle anchors my flagship open-source project, <strong>MedForge AI (v0.1.0-alpha.1)</strong>—a 13-workspace, offline-first, provider-independent medical education framework emphasizing source grounding, answer-key isolation, explainable Beta-Bernoulli mastery estimation, and reproducible evaluation.</p>
       <p>Alongside medical technology, my background includes custom GPU model training on Runpod, AI data annotation and evaluation at Appen, six years of economics and finance scriptwriting for Savvy Economist, full-stack web and 3D game development, and earlier Web3 product founding and community leadership. Across every domain, the objective remains consistent: clear reasoning, honest limitations, and working software.</p>
 
@@ -833,7 +838,7 @@ about_body = f"""
             <h3>Bachelor of Medicine, Bachelor of Surgery</h3>
             <span>Ebonyi State University College of Health Sciences</span>
           </div>
-          <p class="timeline-desc">Medical degree (MBBS).</p>
+          <p class="timeline-desc">Licensed medical doctor (MBBS).</p>
         </div>
         <div class="timeline-row">
           <span class="timeline-date">2020</span>
@@ -1036,6 +1041,8 @@ for idx, p in enumerate(PROJECTS):
             cls += " is-ui"
         elif p.get("image_style") == "framed-portrait":
             cls += " is-portrait"
+        elif p.get("image_style") == "app-contain":
+            cls += " is-app-contain"
         media_block = f"""
     <div class="{cls}" id="media-player">
       <img src="../{e(p['image'])}" alt="{e(p['name'])} — {e(p['short'])}">
@@ -1045,7 +1052,8 @@ for idx, p in enumerate(PROJECTS):
 
     gallery_html = ""
     if p.get("gallery"):
-        g_cls = "case-gallery is-ui-contain" if p.get("gallery_style") == "ui-contain" else "case-gallery"
+        g_style = p.get("gallery_style")
+        g_cls = "case-gallery is-ui-contain" if g_style == "ui-contain" else ("case-gallery is-app-contain" if g_style == "app-contain" else "case-gallery")
         g_cards = "".join(
             f'''<figure>
               <img src="../{e(g['src'])}" alt="{e(g['caption'])}" loading="lazy">

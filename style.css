@@ -566,11 +566,14 @@ h1, h2, h3, h4 {
   color: var(--champagne);
 }
 .hero-sub {
-  margin: 24px 0 0;
-  font-size: clamp(16px, 1.18vw, 18.5px);
-  line-height: 1.72;
+  margin: 22px 0 0;
+  font-size: clamp(16px, 1.16vw, 18.5px);
+  line-height: 1.7;
   color: var(--dark-ink-soft);
   max-width: 54ch;
+}
+.hero-sub + .hero-sub {
+  margin-top: 14px;
 }
 .hero-actions {
   display: flex;
@@ -837,6 +840,18 @@ h1, h2, h3, h4 {
 }
 .work-media-frame.is-portrait img {
   object-fit: contain;
+}
+.work-media-frame.is-app-contain {
+  aspect-ratio: 1009 / 911;
+  max-height: 540px;
+  background: #080b0a;
+  padding: 10px;
+}
+.work-media-frame.is-app-contain img {
+  object-fit: contain;
+}
+.work-media:hover .work-media-frame.is-app-contain img {
+  transform: scale(1.015);
 }
 .work-media-frame img {
   width: 100%;
@@ -1457,6 +1472,18 @@ h1, h2, h3, h4 {
   object-fit: contain;
   margin-inline: auto;
 }
+.case-hero-media.is-app-contain {
+  background: #080b0a;
+  padding: clamp(14px, 2.2vw, 28px);
+}
+.case-hero-media.is-app-contain img {
+  width: auto;
+  max-width: 100%;
+  max-height: 680px;
+  height: auto;
+  object-fit: contain;
+  margin-inline: auto;
+}
 .case-caption {
   padding: 13px 18px;
   border-top: 1px solid var(--line);
@@ -1610,6 +1637,14 @@ h1, h2, h3, h4 {
   object-fit: contain;
   background: #FAF9F6;
   padding: 12px;
+}
+.case-gallery.is-app-contain img {
+  aspect-ratio: auto;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  background: #080b0a;
+  padding: 8px;
 }
 .case-gallery figcaption {
   padding: 11px 14px;
@@ -2200,21 +2235,37 @@ h1, h2, h3, h4 {
   .btn-link { min-height: 44px; }
   .hero {
     min-height: auto;
-    padding: 96px 0 36px;
+    padding: 88px 0 32px;
+  }
+  .hero-top-meta {
+    padding-bottom: 16px;
+    gap: 8px 14px;
   }
   .hero-main {
-    padding: 28px 0 28px;
-    gap: 28px;
+    padding: 22px 0 24px;
+    gap: 24px;
   }
   .hero-headline {
-    font-size: clamp(38px, 10.6vw, 52px);
-    line-height: 1.04;
+    font-size: clamp(36px, 10.2vw, 48px);
+    line-height: 1.03;
     max-width: 15ch;
   }
   .hero-sub {
-    font-size: 16px;
-    line-height: 1.68;
-    max-width: 42ch;
+    margin-top: 16px;
+    font-size: 15.5px;
+    line-height: 1.62;
+    max-width: 40ch;
+  }
+  .hero-sub + .hero-sub {
+    margin-top: 10px;
+  }
+  .hero-actions {
+    gap: 10px 20px;
+    margin-top: 22px;
+  }
+  .hero-actions .btn-primary {
+    padding: 12px 20px;
+    font-size: 13.5px;
   }
   .editorial-portrait {
     width: min(100%, 248px);

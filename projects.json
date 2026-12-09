@@ -14,7 +14,7 @@
     "feature_layout": "obsidian-full",
     "year": "2026",
     "image": "assets/images/medforge/07-assessment-studio-results.png",
-    "image_style": "cover-dark",
+    "image_style": "app-contain",
     "media_label": "GENUINE APPLICATION SCREENSHOT · @MEDFORGE/WEB + @MEDFORGE/API",
     "image_caption": "Genuine local capture of MedForge AI Assessment Studio showing source-grounded MCQ results, verbatim document excerpts, and explicit Clinically Validated: No status.",
     "tagline": "An open-source, offline-first, provider-independent medical education framework (v0.1.0-alpha.1) combining source-grounded knowledge processing, structured assessments, explainable adaptive learning, and reproducible evaluation.",
@@ -41,7 +41,7 @@
     ],
     "gallery_title": "Genuine Application Screenshots (v0.1.0-alpha.1 Offline Reference Demo)",
     "gallery_subtitle": "Captured directly from the running @medforge/web + @medforge/api prototype using synthetic educational data and zero live AI credentials.",
-    "gallery_style": "editorial-cover",
+    "gallery_style": "app-contain",
     "gallery": [
       {
         "src": "assets/images/medforge/05-feedback-recommendation-sm2.png",
