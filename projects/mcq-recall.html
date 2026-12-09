@@ -4,11 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#10131A">
-  <meta name="description" content="A physician-built board review application that converts raw multiple-choice question PDFs into structured active-recall study sessions.">
-  <meta property="og:title" content="MedFlash (MCQ Recall) — Case Study — Henry Okechi">
-  <meta property="og:description" content="A physician-built board review application that converts raw multiple-choice question PDFs into structured active-recall study sessions.">
+  <meta name="description" content="A physician-built medical board review web application that converts uploaded multiple-choice question PDFs into focused active-recall study sessions.">
+  <link rel="canonical" href="https://henryokechi.netlify.app/projects/mcq-recall.html">
+  <meta property="og:url" content="https://henryokechi.netlify.app/projects/mcq-recall.html">
+  <meta property="og:title" content="MedFlash — Case Study — Henry Okechi">
+  <meta property="og:description" content="A physician-built medical board review web application that converts uploaded multiple-choice question PDFs into focused active-recall study sessions.">
   <meta property="og:type" content="website">
-  <title>MedFlash (MCQ Recall) — Case Study — Henry Okechi</title>
+  <title>MedFlash — Case Study — Henry Okechi</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../style.css">
 </head>
@@ -24,7 +26,7 @@
     </a>
     <div class="nav-right">
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../work.html" aria-current="page">Work</a><a href="../about.html">About</a><a href="../index.html#experience">Experience</a><a href="../contact.html">Contact</a>
+        <a href="../index.html">Home</a><a href="../work.html" aria-current="page">Projects</a><a href="../research.html">Research Lab</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf" download>CV</a>
       </nav>
       <button type="button" class="theme-btn" data-theme-toggle aria-label="Toggle reading theme" aria-pressed="false">◐</button>
       <button type="button" class="nav-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
@@ -33,11 +35,11 @@
 </header>
 <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer>
   <nav aria-label="Mobile navigation">
-    <a href="../index.html">Overview</a><a href="../work.html">Work</a><a href="../about.html">About</a><a href="../index.html#experience">Experience</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf">Curriculum Vitae (PDF)</a>
+    <a href="../index.html">Home</a><a href="../work.html">Projects</a><a href="../research.html">Research Lab</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf" download>CV</a>
   </nav>
   <div class="mobile-drawer-foot">
     <span>enryvanie@gmail.com</span>
-    <span>t.me/enryvanie · @Vanieofweb3</span>
+    <span>github.com/hermes-nietzesch · t.me/enryvanie</span>
   </div>
 </div>
 
@@ -45,10 +47,10 @@
     
 <section class="band-obsidian page-header" style="padding-bottom:44px">
   <div class="container">
-    <a class="btn-link" href="../work.html" style="margin-bottom:28px;color:var(--champagne)">← Back to Selected Work</a>
-    <div class="eyebrow" style="display:flex">04 — MEDICAL TECHNOLOGY / EDUCATION</div>
-    <h1>MedFlash (MCQ Recall)<em>.</em></h1>
-    <p>A physician-built board review application that converts raw multiple-choice question PDFs into structured active-recall study sessions.</p>
+    <a class="btn-link" href="../work.html" style="margin-bottom:28px;color:var(--champagne)">← Back to Projects</a>
+    <div class="eyebrow" style="display:flex">02 — Primary Medical Technology · MEDICAL EDUCATION / WEB APPLICATION</div>
+    <h1>MedFlash<em>.</em></h1>
+    <p>A physician-built medical board review web application that converts uploaded multiple-choice question PDFs into focused active-recall study sessions.</p>
   </div>
 </section>
 
@@ -56,8 +58,8 @@
   <div class="container">
     
     <div class="case-hero-media" id="media-player">
-      <img src="../assets/images/live-medflash.png" alt="MedFlash (MCQ Recall) — Medical Board Review, Sharpened">
-      <div class="case-caption">ACTUAL DEPLOYED CAPTURE · LIVE — Live dark-mode board review workspace at mcqrecall.netlify.app.</div>
+      <img src="../assets/images/live-medflash.png" alt="MedFlash — Active-Recall Medical Board Review Engine">
+      <div class="case-caption">GENUINE DEPLOYED CAPTURE · LIVE WEB APP — Live dark-mode medical board review workspace at mcqrecall.netlify.app.</div>
     </div>
 
   </div>
@@ -67,25 +69,32 @@
   <div class="container">
     <div class="case-layout">
       <div class="case-prose">
+        
+        <div class="notice-box">
+          <span class="notice-box-title">Validation Scope &amp; Limitations</span>
+          <p>Self-directed educational revision utility; does not provide medical advice and has not undergone formal educational efficacy trials.</p>
+        </div>
+
+
         <h2>Overview</h2>
-        <p>Born directly from medical exam preparation, MedFlash (MCQ Recall) turns uploaded multi-file MCQ PDFs into focused active-recall study sessions—paired with a built-in Pomodoro timer, session history, and a low-fatigue dark interface.</p>
+        <p>Born directly from medical exam preparation, MedFlash (also linked as MCQ Recall) turns uploaded multi-file MCQ PDFs into structured active-recall study sessions—paired with an integrated Pomodoro focus timer, persistent study history, and a low-fatigue dark interface.</p>
 
         <h2>The Problem</h2>
-        <p>Medical students and doctors preparing for board exams routinely waste hours reformatting past-question PDFs instead of practicing active recall under timed conditions.</p>
+        <p>Medical students and clinicians preparing for board examinations spend hours reformatting past-question PDFs instead of practicing active recall under timed revision blocks.</p>
 
         <h2>Product Concept</h2>
-        <p>Remove setup friction completely: drop one or more MCQ PDFs into the browser, treat each document as a resumable study session, and pair active recall with an integrated Pomodoro workflow.</p>
+        <p>Eliminate onboarding friction: drop one or more MCQ PDFs directly into the browser, treat each document as a resumable study session, and pair recall practice with built-in Pomodoro timing.</p>
 
         <h2>Approach &amp; Implementation</h2>
-        <p>Built a zero-signup client-side web workflow deployed to Netlify, featuring multi-file PDF drag-and-drop ingestion (supporting &#x27;Correct Answer X&#x27; formatting) and four focused navigation views: Sessions, Pomodoro, History, and Settings.</p>
+        <p>Built a zero-signup client-side web application deployed on Netlify supporting multi-file PDF drag-and-drop parsing (&#x27;Correct Answer X&#x27; format) across four focused views: Sessions, Pomodoro, History, and Settings.</p>
 
         <h2>Key Features</h2>
         <ul class="editorial-list">
-          <li>Multi-file drag-and-drop PDF uploader with automatic MCQ and answer-key parsing</li><li>Session-based workspace turning every uploaded PDF into a resumable study deck</li><li>Built-in Pomodoro focus timer for high-volume medical revision blocks</li><li>Persistent study history and customizable review settings in a distraction-free dark UI</li>
+          <li>Multi-file drag-and-drop PDF ingestion with automatic MCQ and answer-key extraction</li><li>Per-document session architecture turning each PDF into a resumable active-recall deck</li><li>Built-in Pomodoro timer tailored for sustained medical exam revision</li><li>Session history tracking and customizable study settings in a distraction-free dark interface</li>
         </ul>
 
         <h2>Challenges &amp; Decisions</h2>
-        <p>Eliminating account walls and supporting multi-file PDF drops directly on the landing screen ensured students can move from raw past questions to active recall in seconds.</p>
+        <p>Removing account walls and processing uploaded PDFs directly in the browser lets medical learners move from raw revision files to active recall in seconds.</p>
 
         <h2>Outcome &amp; Current Status</h2>
         <p>Live and publicly accessible at mcqrecall.netlify.app.</p>
@@ -95,26 +104,26 @@
 
       <aside class="case-aside" aria-label="Project metadata">
         <dl>
+          <dt>Tier</dt>
+          <dd>Primary Medical Technology</dd>
           <dt>Status</dt>
           <dd>Deployed Web Application</dd>
-          <dt>Category</dt>
-          <dd>MEDICAL TECHNOLOGY / EDUCATION</dd>
           <dt>My Role</dt>
-          <dd>Clinical Creator, Product Design &amp; Web Implementation</dd>
+          <dd>Creator, Clinical Workflow Design &amp; Implementation</dd>
           <dt>Year</dt>
           <dd>2026</dd>
           <dt>Technology Stack</dt>
-          <dd>Medical EdTech · PDF Ingestion · JavaScript · Active Recall UX · Netlify</dd>
+          <dd>Medical EdTech · Client-Side PDF Parsing · JavaScript · Active Recall UX · Netlify</dd>
         </dl>
         <div class="case-aside-actions">
-          <a class="btn-primary" href="https://mcqrecall.netlify.app" target="_blank" rel="noopener noreferrer">Open MedFlash Live ↗</a><a class="btn-link" href="../contact.html">Discuss a Similar Build <span class="arrow">→</span></a>
+          <a class="btn-primary" href="https://mcqrecall.netlify.app" target="_blank" rel="noopener noreferrer">Open MedFlash Live ↗</a><a class="btn-link" href="../contact.html">Discuss Collaboration <span class="arrow">→</span></a>
         </div>
       </aside>
     </div>
 
     <div class="case-nav">
-      <a class="btn-link" href="project-mucci.html">← 03 Project Mucci</a>
-      <a class="btn-link" href="kasala.html">05 Kasala →</a>
+      <a class="btn-link" href="medforge.html">← 01 MedForge AI</a>
+      <a class="btn-link" href="vitalpulse.html">03 VitalPulse →</a>
     </div>
   </div>
 </section>
@@ -126,9 +135,9 @@
     
     <div class="closing-spread reveal">
       <div>
-        <div class="eyebrow">Contact</div>
-        <h2 class="closing-headline">Have something ambitious <em>in mind?</em></h2>
-        <p class="closing-copy">I'm open to thoughtful collaborations, remote roles, and meaningful challenges across AI, healthcare, product engineering, and Web3 ecosystems.</p>
+        <div class="eyebrow">07 · Collaboration &amp; Contact</div>
+        <h2 class="closing-headline">Let's build reliable <em>medical &amp; AI systems.</em></h2>
+        <p class="closing-copy">Open to medical AI evaluation and training roles, open-source clinical education research collaborations, and thoughtful engineering teams working at the intersection of medicine, AI, and human-computer interaction.</p>
         <div class="oversized-email-wrap">
           <a class="oversized-email" href="mailto:enryvanie@gmail.com">enryvanie@gmail.com</a>
           <button type="button" class="btn-primary" data-copy-email>Copy Email Address</button>
@@ -147,21 +156,21 @@
           </div>
         </dl>
         <nav class="closing-dir-list" aria-label="Direct contact channels">
-          <a class="closing-dir-row" href="https://t.me/enryvanie" target="_blank" rel="noopener noreferrer">
-            <span>Telegram (@enryvanie)</span>
-            <span>Direct Message ↗</span>
+          <a class="closing-dir-row" href="https://github.com/hermes-nietzesch" target="_blank" rel="noopener noreferrer">
+            <span>GitHub (hermes-nietzesch)</span>
+            <span>Repositories ↗</span>
           </a>
           <a class="closing-dir-row" href="https://www.linkedin.com/in/henry-okechi-b20283422" target="_blank" rel="noopener noreferrer">
             <span>LinkedIn</span>
             <span>Profile ↗</span>
           </a>
+          <a class="closing-dir-row" href="https://t.me/enryvanie" target="_blank" rel="noopener noreferrer">
+            <span>Telegram (@enryvanie)</span>
+            <span>Direct Message ↗</span>
+          </a>
           <a class="closing-dir-row" href="https://x.com/Vanieofweb3" target="_blank" rel="noopener noreferrer">
             <span>X (@Vanieofweb3)</span>
-            <span>Social ↗</span>
-          </a>
-          <a class="closing-dir-row" href="https://github.com/hermes-nietzesch" target="_blank" rel="noopener noreferrer">
-            <span>GitHub (hermes-nietzesch)</span>
-            <span>Repositories ↗</span>
+            <span>Updates ↗</span>
           </a>
           <a class="closing-dir-row" href="../assets/Henry_Okechi_CV.pdf" download>
             <span>Curriculum Vitae (PDF)</span>
@@ -176,7 +185,7 @@
     </div>
 
     <div class="site-footer-bar">
-      <span>© <span data-year>2026</span> Henry Okechi — Medicine, AI, Product &amp; Web3</span>
+      <span>© <span data-year>2026</span> Henry Okechi — Physician &amp; AI Systems Builder</span>
       <span>Nigeria · Remote Worldwide (UTC+1)</span>
     </div>
   </div>

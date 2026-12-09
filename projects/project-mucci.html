@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#10131A">
-  <meta name="description" content="A cohort mentorship command center for running structured programs, reviewing daily check-ins, and delivering image-annotated feedback with Firebase RBAC.">
+  <meta name="description" content="A cohort mentorship platform for structured programs, daily check-ins, and image-annotated feedback backed by Firebase authentication and Vitest authorization suites.">
+  <link rel="canonical" href="https://henryokechi.netlify.app/projects/project-mucci.html">
+  <meta property="og:url" content="https://henryokechi.netlify.app/projects/project-mucci.html">
   <meta property="og:title" content="Project Mucci — Case Study — Henry Okechi">
-  <meta property="og:description" content="A cohort mentorship command center for running structured programs, reviewing daily check-ins, and delivering image-annotated feedback with Firebase RBAC.">
+  <meta property="og:description" content="A cohort mentorship platform for structured programs, daily check-ins, and image-annotated feedback backed by Firebase authentication and Vitest authorization suites.">
   <meta property="og:type" content="website">
   <title>Project Mucci — Case Study — Henry Okechi</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -24,7 +26,7 @@
     </a>
     <div class="nav-right">
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../work.html" aria-current="page">Work</a><a href="../about.html">About</a><a href="../index.html#experience">Experience</a><a href="../contact.html">Contact</a>
+        <a href="../index.html">Home</a><a href="../work.html" aria-current="page">Projects</a><a href="../research.html">Research Lab</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf" download>CV</a>
       </nav>
       <button type="button" class="theme-btn" data-theme-toggle aria-label="Toggle reading theme" aria-pressed="false">◐</button>
       <button type="button" class="nav-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
@@ -33,11 +35,11 @@
 </header>
 <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer>
   <nav aria-label="Mobile navigation">
-    <a href="../index.html">Overview</a><a href="../work.html">Work</a><a href="../about.html">About</a><a href="../index.html#experience">Experience</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf">Curriculum Vitae (PDF)</a>
+    <a href="../index.html">Home</a><a href="../work.html">Projects</a><a href="../research.html">Research Lab</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf" download>CV</a>
   </nav>
   <div class="mobile-drawer-foot">
     <span>enryvanie@gmail.com</span>
-    <span>t.me/enryvanie · @Vanieofweb3</span>
+    <span>github.com/hermes-nietzesch · t.me/enryvanie</span>
   </div>
 </div>
 
@@ -45,10 +47,10 @@
     
 <section class="band-obsidian page-header" style="padding-bottom:44px">
   <div class="container">
-    <a class="btn-link" href="../work.html" style="margin-bottom:28px;color:var(--champagne)">← Back to Selected Work</a>
-    <div class="eyebrow" style="display:flex">03 — SAAS / MENTORSHIP PLATFORM</div>
+    <a class="btn-link" href="../work.html" style="margin-bottom:28px;color:var(--champagne)">← Back to Projects</a>
+    <div class="eyebrow" style="display:flex">07 — Additional Engineering · FULL-STACK ENGINEERING / SAAS</div>
     <h1>Project Mucci<em>.</em></h1>
-    <p>A cohort mentorship command center for running structured programs, reviewing daily check-ins, and delivering image-annotated feedback with Firebase RBAC.</p>
+    <p>A cohort mentorship platform for structured programs, daily check-ins, and image-annotated feedback backed by Firebase authentication and Vitest authorization suites.</p>
   </div>
 </section>
 
@@ -56,8 +58,8 @@
   <div class="container">
     
     <div class="case-hero-media is-ui" id="media-player">
-      <img src="../assets/images/live-mucci.png" alt="Project Mucci — Mentorship, Made Accountable">
-      <div class="case-caption">ACTUAL DEPLOYED CAPTURE · LIVE — Live authentication entry portal at project-mucci.web.app (Google OAuth &amp; invitation-gated cohort onboarding).</div>
+      <img src="../assets/images/live-mucci.png" alt="Project Mucci — Cohort Mentorship Platform with Firebase RBAC">
+      <div class="case-caption">GENUINE DEPLOYED CAPTURE · LIVE — Live authentication entry portal at project-mucci.web.app (Google OAuth &amp; invitation-gated cohort onboarding).</div>
     </div>
 
   </div>
@@ -67,38 +69,40 @@
   <div class="container">
     <div class="case-layout">
       <div class="case-prose">
+        
+
         <h2>Overview</h2>
-        <p>Project Mucci gives mentors and cohorts a dedicated workspace for daily accountability. Mentors create programs, invite cohorts securely, track daily mentee check-ins, and return annotated visual feedback—backed by Firebase authentication, Firestore membership rules, and automated authorization tests.</p>
+        <p>Project Mucci gives mentors and cohorts a structured workspace for daily accountability. Mentors manage programs, invite cohorts securely, track daily progress check-ins, and return annotated visual feedback—backed by Firebase authentication, Firestore membership rules, and automated authorization tests.</p>
 
         <h2>The Problem</h2>
-        <p>Mentorship cohorts frequently scatter across messaging apps and shared spreadsheets, making it difficult to enforce program membership boundaries, track consistent daily progress, or preserve structured feedback over time.</p>
+        <p>Mentorship cohorts frequently scatter across messaging threads and spreadsheets, weakening membership boundaries, accountability tracking, and durable visual feedback.</p>
 
         <h2>Product Concept</h2>
-        <p>Build an invitation-gated mentor-and-mentee command center where daily progress logs, visual critique, and strict Firestore access controls live in a single reliable workspace.</p>
+        <p>Build an invitation-gated mentor-and-mentee workspace uniting daily progress logs, annotated visual critique, and tested Firestore access controls.</p>
 
         <h2>Approach &amp; Implementation</h2>
-        <p>Engineered the frontend in React, TypeScript, and Vite backed by Firebase Auth, Firestore, and Storage rules, with Vitest authorization tests validating program access and member removal.</p>
+        <p>Built in React, TypeScript, and Vite with Firebase Auth, Firestore, and Storage rules, backed by Vitest security tests covering program access and member removal.</p>
 
         <h2>Key Features</h2>
         <ul class="editorial-list">
-          <li>Cohort program setup with Google OAuth and email-invitation onboarding</li><li>Daily mentee progress check-ins with status tracking and mentor review queues</li><li>Mentor feedback supporting direct image annotations for visual correction</li><li>Firebase authentication, Firestore-backed membership schema, and Storage security rules</li><li>Vitest security and authorization tests covering program access and member removal</li>
+          <li>Cohort program setup with Google OAuth and invitation-gated onboarding</li><li>Daily mentee progress check-ins with status and mentor review queues</li><li>Direct image-annotation feedback tools for visual correction</li><li>Firebase authentication, Firestore membership schema, and Storage security rules</li><li>Automated Vitest security and authorization tests for program access and member removal</li>
         </ul>
 
         <h2>Challenges &amp; Decisions</h2>
-        <p>Assignments, grading, and analytics modules were intentionally kept locked in the current build so core check-in workflows and Firestore authorization boundaries could be hardened first.</p>
+        <p>Assignments, grading, and analytics modules were intentionally kept locked in the documented build so core check-in workflows and authorization rules could be hardened first.</p>
 
         <h2>Outcome &amp; Current Status</h2>
-        <p>Deployed live on Firebase Hosting (project-mucci.web.app) with public source and authorization tests documented in GitHub.</p>
+        <p>Deployed live at project-mucci.web.app with public source and tests on GitHub.</p>
 
         
       </div>
 
       <aside class="case-aside" aria-label="Project metadata">
         <dl>
+          <dt>Tier</dt>
+          <dd>Additional Engineering</dd>
           <dt>Status</dt>
           <dd>Deployed Platform · Evolving</dd>
-          <dt>Category</dt>
-          <dd>SAAS / MENTORSHIP PLATFORM</dd>
           <dt>My Role</dt>
           <dd>Product Direction, Full-Stack Implementation &amp; Authorization Testing</dd>
           <dt>Year</dt>
@@ -107,14 +111,14 @@
           <dd>React · TypeScript · Firebase · Firestore · Vite · Vitest</dd>
         </dl>
         <div class="case-aside-actions">
-          <a class="btn-primary" href="https://project-mucci.web.app" target="_blank" rel="noopener noreferrer">Visit Live Platform ↗</a><a class="btn-link" href="https://github.com/hermes-nietzesch/Project-Mucci" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a><a class="btn-link" href="../contact.html">Discuss a Similar Build <span class="arrow">→</span></a>
+          <a class="btn-primary" href="https://project-mucci.web.app" target="_blank" rel="noopener noreferrer">Visit Live Platform ↗</a><a class="btn-link" href="https://github.com/hermes-nietzesch/Project-Mucci" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a><a class="btn-link" href="../contact.html">Discuss Collaboration <span class="arrow">→</span></a>
         </div>
       </aside>
     </div>
 
     <div class="case-nav">
-      <a class="btn-link" href="irysnameservice.html">← 02 Irysnameservice</a>
-      <a class="btn-link" href="mcq-recall.html">04 MedFlash (MCQ Recall) →</a>
+      <a class="btn-link" href="azarun.html">← 06 Azarun</a>
+      <a class="btn-link" href="hodos.html">08 Hodos →</a>
     </div>
   </div>
 </section>
@@ -126,9 +130,9 @@
     
     <div class="closing-spread reveal">
       <div>
-        <div class="eyebrow">Contact</div>
-        <h2 class="closing-headline">Have something ambitious <em>in mind?</em></h2>
-        <p class="closing-copy">I'm open to thoughtful collaborations, remote roles, and meaningful challenges across AI, healthcare, product engineering, and Web3 ecosystems.</p>
+        <div class="eyebrow">07 · Collaboration &amp; Contact</div>
+        <h2 class="closing-headline">Let's build reliable <em>medical &amp; AI systems.</em></h2>
+        <p class="closing-copy">Open to medical AI evaluation and training roles, open-source clinical education research collaborations, and thoughtful engineering teams working at the intersection of medicine, AI, and human-computer interaction.</p>
         <div class="oversized-email-wrap">
           <a class="oversized-email" href="mailto:enryvanie@gmail.com">enryvanie@gmail.com</a>
           <button type="button" class="btn-primary" data-copy-email>Copy Email Address</button>
@@ -147,21 +151,21 @@
           </div>
         </dl>
         <nav class="closing-dir-list" aria-label="Direct contact channels">
-          <a class="closing-dir-row" href="https://t.me/enryvanie" target="_blank" rel="noopener noreferrer">
-            <span>Telegram (@enryvanie)</span>
-            <span>Direct Message ↗</span>
+          <a class="closing-dir-row" href="https://github.com/hermes-nietzesch" target="_blank" rel="noopener noreferrer">
+            <span>GitHub (hermes-nietzesch)</span>
+            <span>Repositories ↗</span>
           </a>
           <a class="closing-dir-row" href="https://www.linkedin.com/in/henry-okechi-b20283422" target="_blank" rel="noopener noreferrer">
             <span>LinkedIn</span>
             <span>Profile ↗</span>
           </a>
+          <a class="closing-dir-row" href="https://t.me/enryvanie" target="_blank" rel="noopener noreferrer">
+            <span>Telegram (@enryvanie)</span>
+            <span>Direct Message ↗</span>
+          </a>
           <a class="closing-dir-row" href="https://x.com/Vanieofweb3" target="_blank" rel="noopener noreferrer">
             <span>X (@Vanieofweb3)</span>
-            <span>Social ↗</span>
-          </a>
-          <a class="closing-dir-row" href="https://github.com/hermes-nietzesch" target="_blank" rel="noopener noreferrer">
-            <span>GitHub (hermes-nietzesch)</span>
-            <span>Repositories ↗</span>
+            <span>Updates ↗</span>
           </a>
           <a class="closing-dir-row" href="../assets/Henry_Okechi_CV.pdf" download>
             <span>Curriculum Vitae (PDF)</span>
@@ -176,7 +180,7 @@
     </div>
 
     <div class="site-footer-bar">
-      <span>© <span data-year>2026</span> Henry Okechi — Medicine, AI, Product &amp; Web3</span>
+      <span>© <span data-year>2026</span> Henry Okechi — Physician &amp; AI Systems Builder</span>
       <span>Nigeria · Remote Worldwide (UTC+1)</span>
     </div>
   </div>

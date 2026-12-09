@@ -1,15 +1,15 @@
-# Henry Okechi — Portfolio (Obsidian & Ivory Editorial Redesign)
+# Henry Okechi — Physician & AI Systems Builder
 
-An editorial, minimalist personal portfolio built around the **Obsidian & Ivory** design system (`Instrument Serif` + `Manrope` + `IBM Plex Mono`).
+Static HTML/CSS/JS portfolio generated from canonical JSON sources (`projects.json` and `research.json`) via `build.py`, retaining the Obsidian & Ivory editorial design system.
 
-## Preview Locally
+## Canonical Sources
+- `projects.json` — Categorized project hierarchy (Primary Medical Technology, Research & Applied AI, Additional Engineering, Previous Ventures & Professional Experience).
+- `research.json` — Structured Research Lab entries (research question, hypothesis, methodology, architecture, experimental results, limitations, status, future directions, supporting artifacts).
+- `build.py` — Generates `index.html`, `work.html`, `research.html`, `about.html`, `contact.html`, and all `projects/*.html` case studies.
+
+## Build & Preview Locally
 ```bash
+python build.py
 python -m http.server 4173
 ```
 Then visit `http://localhost:4173`.
-
-## Regenerating Static Pages
-`projects.json` is the single source of truth for all 12 project entries and case studies. After editing `projects.json` or `build.py`, run:
-```bash
-python build.py
-```

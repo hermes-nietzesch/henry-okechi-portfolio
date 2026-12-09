@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#10131A">
+  <meta name="description" content="Structured research notes, methodologies, technical architectures, verified offline results, and explicit limitations by Henry Okechi.">
+  <link rel="canonical" href="https://henryokechi.netlify.app/research.html">
+  <meta property="og:url" content="https://henryokechi.netlify.app/research.html">
+  <meta property="og:title" content="Research Lab — Henry Okechi">
+  <meta property="og:description" content="Structured research notes, methodologies, technical architectures, verified offline results, and explicit limitations by Henry Okechi.">
+  <meta property="og:type" content="website">
+  <title>Research Lab — Henry Okechi</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<div class="scroll-progress" data-scroll-progress aria-hidden="true"></div>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header" data-site-header data-scrolled="false">
+  <div class="container nav-inner">
+    <a class="brand-wordmark" href="index.html" aria-label="Henry Okechi home">
+      <span class="brand-monogram" aria-hidden="true">HO</span>
+      <span>HENRY OKECHI</span>
+    </a>
+    <div class="nav-right">
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">Home</a><a href="work.html">Projects</a><a href="research.html" aria-current="page">Research Lab</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="assets/Henry_Okechi_CV.pdf" download>CV</a>
+      </nav>
+      <button type="button" class="theme-btn" data-theme-toggle aria-label="Toggle reading theme" aria-pressed="false">◐</button>
+      <button type="button" class="nav-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
+    </div>
+  </div>
+</header>
+<div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer>
+  <nav aria-label="Mobile navigation">
+    <a href="index.html">Home</a><a href="work.html">Projects</a><a href="research.html">Research Lab</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="assets/Henry_Okechi_CV.pdf" download>CV</a>
+  </nav>
+  <div class="mobile-drawer-foot">
+    <span>enryvanie@gmail.com</span>
+    <span>github.com/hermes-nietzesch · t.me/enryvanie</span>
+  </div>
+</div>
+
+  <main id="main">
+    
+<section class="band-obsidian page-header">
+  <div class="container">
+    <div class="eyebrow">Research Lab — Structured Documentation</div>
+    <h1>Evidence, methodology &amp; <em>explicit limits.</em></h1>
+    <p>Active and completed technical investigations across source-grounded medical education AI, offline evaluation, vision-to-motion exploration, learning systems, and custom model training.</p>
+  </div>
+</section>
+
+<section class="band-ivory section-compact">
+  <div class="container">
+    <div class="notice-box" style="margin-top:0">
+      <span class="notice-box-title">Scientific Integrity &amp; Scope Policy</span>
+      <p>Every Research Lab entry distinguishes software verification from empirical efficacy and clinical validation. Unpublished projects (such as Vision-to-Motion Engine) and evolving learning systems (such as AXIOM Academy) explicitly omit unverified benchmarks, public links, or efficacy claims until reproducible evidence exists.</p>
+    </div>
+
+    
+    <article class="research-entry reveal" id="medforge-offline-evaluation">
+      <div class="research-entry-head">
+        <span class="eyebrow"><span class="eyebrow-num">R-01</span> MEDICAL AI / EVALUATION ARCHITECTURE</span>
+        <span class="mono-meta">Open-Source Alpha · v0.1.0-alpha.1 · 2026</span>
+      </div>
+      <h2 class="research-entry-title">Source-Grounded Medical Education &amp; Reproducible Offline Evaluation</h2>
+      <p class="research-entry-summary">Investigating how an offline-first, provider-independent medical education framework can enforce deterministic citation provenance, explainable mastery uncertainty, and auditable validation boundaries without conflating passing software tests with clinical validity.</p>
+
+      <dl class="research-dl">
+        <div class="research-dl-item">
+          <dt>Research Question</dt>
+          <dd>Can a modular medical education AI architecture enforce strict document-level source grounding, answer-key isolation, explainable mastery estimation, and reproducible evaluation entirely offline—while making unverified clinical and learning-efficacy boundaries impossible to hide?</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Hypothesis</dt>
+          <dd>Separating deterministic knowledge provenance, assessment administration, Beta-Bernoulli mastery modeling, and server-only AI provider orchestration into strictly isolated workspace packages reduces silent citation fabrication and exposes exact validation gaps before any live model or human study is run.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Methodology</dt>
+          <dd>Engineered a 13-workspace TypeScript monorepo (@medforge/*) with zero-credential offline execution by default (MockAIProvider), deterministic UTF-16 span &amp; SHA-256 provenance verification, lexical BM25 retrieval benchmarks, synthetic assessment and adaptive-learner invariant suites, a 10-category offline adversarial hallucination suite, and an explicit 11-level validation taxonomy.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Technical Architecture</dt>
+          <dd>Modular npm workspaces separating pure browser-safe contracts and engines (@medforge/schemas, core, knowledge, assessment, adaptive, providers, evaluation) from server-only isolation packages (knowledge-server with isolated pdfjs-dist worker threads, assessment-server with answer-key isolated stores, adaptive-server, and providers-server for opt-in Anthropic, OpenAI, and Gemini adapters) behind a Hono API and React 19 / Vite 8 reference UI.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Experimental Results</dt>
+          <dd>Offline software verification at v0.1.0-alpha.1: 173 automated tests passing across 13 workspaces; 45 offline developer examples passing; synthetic BM25 retrieval benchmark (8 synthetic docs, 11 chunks, 10 queries) scored Precision@3 37.5%, Recall@3 75%, MRR 68.75%, and 100% zero-relevance true negative rate; 36/36 synthetic assessment quality cases passing; 33/33 synthetic adaptive invariant cases passing; 13/13 offline adversarial hallucination and sequencing checks passing; 64 original multi-specialty synthetic cases structurally verified with 0 billable API requests.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Current Status</dt>
+          <dd>Open-source alpha pre-release (v0.1.0-alpha.1, Apache 2.0) published on GitHub with reproducible npm run evaluate reports (JSON/Markdown/CSV) and documented Sprint 5 architecture.</dd>
+        </div>
+        <div class="research-dl-item is-full">
+          <dt>Limitations &amp; Explicit Non-Claims</dt>
+          <dd>Zero external medical-educator reviews completed (0/64 dataset cases reviewed; medicallyReviewed: false). Not a medical device, clinical decision-support system, or diagnostic tool (clinicallyValidated: false). No human learning efficacy proven (humanLearningEfficacyProven: false). Live AI provider benchmarks (Anthropic, OpenAI, Gemini) are explicitly marked not-run in offline CI. Lexical BM25 retrieval exhibits known limitations on medical abbreviations, synonyms, and negation. Server stores are single-instance in-memory.</dd>
+        </div>
+        <div class="research-dl-item is-full">
+          <dt>Future Directions</dt>
+          <dd>Independent external medical-educator review of the 64-case reference dataset, persistent storage and multi-user authentication, budgeted comparative evaluations across live AI providers, psychometric calibration, and voluntary non-clinical educational pilot studies.</dd>
+        </div>
+      </dl>
+
+      <div class="research-artifacts">
+        <span class="mono-meta">Supporting Artifacts:</span>
+        <a class="btn-link" href="https://github.com/hermes-nietzesch/Medforge" target="_blank" rel="noopener noreferrer">MedForge AI Repository (v0.1.0-alpha.1) <span class="arrow">↗</span></a><a class="btn-link" href="projects/medforge.html">MedForge AI Case Study <span class="arrow">→</span></a><a class="btn-link" href="https://github.com/hermes-nietzesch/Medforge/blob/main/docs/VALIDATION_LIMITATIONS.md" target="_blank" rel="noopener noreferrer">Validation Limitations Doc <span class="arrow">↗</span></a>
+      </div>
+    </article>
+
+    <article class="research-entry reveal" id="vision-to-motion-engine">
+      <div class="research-entry-head">
+        <span class="eyebrow"><span class="eyebrow-num">R-02</span> COMPUTER VISION / MOTION MODELING</span>
+        <span class="mono-meta">Ongoing · Unpublished Experimental Project · 2026 — Ongoing</span>
+      </div>
+      <h2 class="research-entry-title">Vision-to-Motion Engine</h2>
+      <p class="research-entry-summary">An ongoing, unpublished experimental research effort investigating structured mappings from visual inputs to coherent motion representations. No public repository, benchmarks, or medical applications are claimed.</p>
+
+      <dl class="research-dl">
+        <div class="research-dl-item">
+          <dt>Research Question</dt>
+          <dd>How can visual observations be structured into controllable, temporally consistent motion representations within lightweight experimental pipelines?</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Hypothesis</dt>
+          <dd>Working hypothesis under internal exploration; formal falsifiable claims are deferred until controlled experimental protocols and baseline datasets are finalized.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Methodology</dt>
+          <dd>Iterative exploratory prototyping and architecture exploration. Formal evaluation datasets, baseline comparisons, and reproducible protocols are not yet published.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Technical Architecture</dt>
+          <dd>Experimental internal pipeline under active iteration; architectural specifications are unpublished and subject to change.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Experimental Results</dt>
+          <dd>No published experimental results or benchmarks are available at this stage. Performance metrics are intentionally omitted until reproducible evaluation is complete.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Current Status</dt>
+          <dd>Active internal exploration (unpublished). Entry maintained in the Research Lab to document active inquiry transparently without premature claims.</dd>
+        </div>
+        <div class="research-dl-item is-full">
+          <dt>Limitations &amp; Explicit Non-Claims</dt>
+          <dd>Ongoing unpublished experimental project. No public source repository exists at present, no benchmark performance is claimed, and no medical, diagnostic, or clinical applications are claimed or validated.</dd>
+        </div>
+        <div class="research-dl-item is-full">
+          <dt>Future Directions</dt>
+          <dd>Define a reproducible experimental benchmark, isolate failure modes, and publish an open technical write-up or artifact only once measurable results exist.</dd>
+        </div>
+      </dl>
+
+      <div class="research-artifacts">
+        <span class="mono-meta">Supporting Artifacts:</span>
+        <a class="btn-link" href="projects/vision-to-motion-engine.html">Project Summary Entry <span class="arrow">→</span></a>
+      </div>
+    </article>
+
+    <article class="research-entry reveal" id="axiom-academy">
+      <div class="research-entry-head">
+        <span class="eyebrow"><span class="eyebrow-num">R-03</span> LEARNING SYSTEMS / INSTRUCTIONAL DESIGN</span>
+        <span class="mono-meta">Evolving Learning Systems Project · 2026 — Evolving</span>
+      </div>
+      <h2 class="research-entry-title">AXIOM Academy — Structured Learning Systems Architecture</h2>
+      <p class="research-entry-summary">An evolving learning systems project exploring structured curriculum design, prerequisite sequencing, and clear technical instruction. Educational efficacy has not been empirically established.</p>
+
+      <dl class="research-dl">
+        <div class="research-dl-item">
+          <dt>Research Question</dt>
+          <dd>How can structured instructional sequences, concept decomposition, and active-recall checkpoints make complex technical and interdisciplinary subjects more legible for self-directed learners?</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Hypothesis</dt>
+          <dd>Explicit prerequisite mapping paired with clear conceptual scaffolding and active-recall checkpoints may reduce cognitive overload compared to unstructured self-study, pending empirical testing.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Methodology</dt>
+          <dd>Iterative curriculum structuring, learning-workflow design, and software-assisted instructional prototyping informed by prior educational communication and active-recall tooling.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Technical Architecture</dt>
+          <dd>Evolving modular learning-system architecture currently in iterative design; full system specification and public platform artifacts are still under development.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Experimental Results</dt>
+          <dd>No controlled cohort studies or empirical learning-gain benchmarks have been conducted. Educational efficacy is explicitly not claimed.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Current Status</dt>
+          <dd>Active design and curriculum architecture iteration.</dd>
+        </div>
+        <div class="research-dl-item is-full">
+          <dt>Limitations &amp; Explicit Non-Claims</dt>
+          <dd>Evolving project in active development. Established educational efficacy, completion improvements, and validated assessment outcomes are not claimed.</dd>
+        </div>
+        <div class="research-dl-item is-full">
+          <dt>Future Directions</dt>
+          <dd>Complete core learning modules, publish structured instructional prototypes, and run transparent learner usability feedback loops before making efficacy claims.</dd>
+        </div>
+      </dl>
+
+      <div class="research-artifacts">
+        <span class="mono-meta">Supporting Artifacts:</span>
+        <a class="btn-link" href="projects/axiom-academy.html">Project Summary Entry <span class="arrow">→</span></a>
+      </div>
+    </article>
+
+    <article class="research-entry reveal" id="azarun-character-consistency">
+      <div class="research-entry-head">
+        <span class="eyebrow"><span class="eyebrow-num">R-04</span> APPLIED GENERATIVE AI / MODEL TRAINING</span>
+        <span class="mono-meta">Applied Experiment · Artifacts Published · 2026</span>
+      </div>
+      <h2 class="research-entry-title">Cross-Shot Character Consistency in Generative Video Pipelines</h2>
+      <p class="research-entry-summary">Applied GPU model-training experiment testing whether custom LoRA weights trained on Runpod infrastructure can preserve protagonist facial identity and costume details across multi-shot generative video workflows.</p>
+
+      <dl class="research-dl">
+        <div class="research-dl-item">
+          <dt>Research Question</dt>
+          <dd>Does training custom character-specific LoRA checkpoints prior to image-to-video synthesis meaningfully reduce protagonist identity drift across dramatic lighting and camera-angle changes?</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Hypothesis</dt>
+          <dd>Anchoring keyframe generation on custom Runpod-trained LoRA weights (azarun_god_v1) improves qualitative cross-shot continuity compared to zero-shot text prompting across heterogeneous video generators.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Methodology</dt>
+          <dd>Curated multi-angle character datasets, trained iterative LoRA checkpoints (azarun_god_v1) on Runpod GPU infrastructure, inspected checkpoint outputs qualitatively across lighting conditions, and animated selected keyframes using Kling AI and Seedance.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Technical Architecture</dt>
+          <dd>Runpod GPU LoRA training workflow (safetensors checkpoints) feeding static keyframe synthesis, followed by image-to-video motion direction in Kling AI and Seedance with prompt orchestration via Gemini and ChatGPT.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Experimental Results</dt>
+          <dd>Qualitative visual inspection across independent keyframes and four rendered MP4 sequences demonstrates preserved facial geometry, braids, pauldrons, obsidian armor markings, and weapon silhouette. Formal quantitative identity metrics (e.g., ArcFace or CLIP cosine similarity) have not been computed.</dd>
+        </div>
+        <div class="research-dl-item">
+          <dt>Current Status</dt>
+          <dd>Completed initial trailer sequence and LoRA checkpoint suite; four playable MP4 clips and side-by-side LoRA renders are embedded on the Azarun case study page.</dd>
+        </div>
+        <div class="research-dl-item is-full">
+          <dt>Limitations &amp; Explicit Non-Claims</dt>
+          <dd>Evaluated qualitatively via visual inspection only; no automated identity-similarity benchmark or controlled A/B human rater study was performed. Purely creative/media application with no medical relevance.</dd>
+        </div>
+        <div class="research-dl-item is-full">
+          <dt>Future Directions</dt>
+          <dd>Add automated face/identity embedding similarity checks across checkpoints and evaluate newer image-to-video temporal consistency models.</dd>
+        </div>
+      </dl>
+
+      <div class="research-artifacts">
+        <span class="mono-meta">Supporting Artifacts:</span>
+        <a class="btn-link" href="projects/azarun.html">Azarun Playable Reel &amp; LoRA Gallery <span class="arrow">→</span></a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+  </main>
+  
+<footer class="band-obsidian closing-frame" id="contact">
+  <div class="container">
+    
+    <div class="closing-spread reveal">
+      <div>
+        <div class="eyebrow">07 · Collaboration &amp; Contact</div>
+        <h2 class="closing-headline">Let's build reliable <em>medical &amp; AI systems.</em></h2>
+        <p class="closing-copy">Open to medical AI evaluation and training roles, open-source clinical education research collaborations, and thoughtful engineering teams working at the intersection of medicine, AI, and human-computer interaction.</p>
+        <div class="oversized-email-wrap">
+          <a class="oversized-email" href="mailto:enryvanie@gmail.com">enryvanie@gmail.com</a>
+          <button type="button" class="btn-primary" data-copy-email>Copy Email Address</button>
+        </div>
+      </div>
+
+      <div class="closing-directory">
+        <dl class="closing-meta-grid">
+          <div>
+            <dt>Availability</dt>
+            <dd>Remote Worldwide · UTC+1</dd>
+          </div>
+          <div>
+            <dt>Languages</dt>
+            <dd>English · Russian (B1) · French (A2)</dd>
+          </div>
+        </dl>
+        <nav class="closing-dir-list" aria-label="Direct contact channels">
+          <a class="closing-dir-row" href="https://github.com/hermes-nietzesch" target="_blank" rel="noopener noreferrer">
+            <span>GitHub (hermes-nietzesch)</span>
+            <span>Repositories ↗</span>
+          </a>
+          <a class="closing-dir-row" href="https://www.linkedin.com/in/henry-okechi-b20283422" target="_blank" rel="noopener noreferrer">
+            <span>LinkedIn</span>
+            <span>Profile ↗</span>
+          </a>
+          <a class="closing-dir-row" href="https://t.me/enryvanie" target="_blank" rel="noopener noreferrer">
+            <span>Telegram (@enryvanie)</span>
+            <span>Direct Message ↗</span>
+          </a>
+          <a class="closing-dir-row" href="https://x.com/Vanieofweb3" target="_blank" rel="noopener noreferrer">
+            <span>X (@Vanieofweb3)</span>
+            <span>Updates ↗</span>
+          </a>
+          <a class="closing-dir-row" href="assets/Henry_Okechi_CV.pdf" download>
+            <span>Curriculum Vitae (PDF)</span>
+            <span>Download ↓</span>
+          </a>
+          <a class="closing-dir-row" href="contact.html">
+            <span>Compose a Structured Brief</span>
+            <span>Contact Page →</span>
+          </a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="site-footer-bar">
+      <span>© <span data-year>2026</span> Henry Okechi — Physician &amp; AI Systems Builder</span>
+      <span>Nigeria · Remote Worldwide (UTC+1)</span>
+    </div>
+  </div>
+</footer>
+<script src="site.js" defer></script>
+
+</body>
+</html>

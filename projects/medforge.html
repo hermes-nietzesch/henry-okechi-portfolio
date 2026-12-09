@@ -4,9 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#10131A">
-  <meta name="description" content="A multi-screen React clinical learning prototype uniting generated study timetables, note ingestion flows, OSCE practice, MCQ views, and an AI mentor interface.">
+  <meta name="description" content="An open-source, offline-first, provider-independent medical education framework (v0.1.0-alpha.1) combining source-grounded knowledge processing, structured assessments, explainable adaptive learning, and reproducible evaluation.">
+  <link rel="canonical" href="https://henryokechi.netlify.app/projects/medforge.html">
+  <meta property="og:url" content="https://henryokechi.netlify.app/projects/medforge.html">
   <meta property="og:title" content="MedForge AI — Case Study — Henry Okechi">
-  <meta property="og:description" content="A multi-screen React clinical learning prototype uniting generated study timetables, note ingestion flows, OSCE practice, MCQ views, and an AI mentor interface.">
+  <meta property="og:description" content="An open-source, offline-first, provider-independent medical education framework (v0.1.0-alpha.1) combining source-grounded knowledge processing, structured assessments, explainable adaptive learning, and reproducible evaluation.">
   <meta property="og:type" content="website">
   <title>MedForge AI — Case Study — Henry Okechi</title>
   <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
@@ -24,7 +26,7 @@
     </a>
     <div class="nav-right">
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="../work.html" aria-current="page">Work</a><a href="../about.html">About</a><a href="../index.html#experience">Experience</a><a href="../contact.html">Contact</a>
+        <a href="../index.html">Home</a><a href="../work.html" aria-current="page">Projects</a><a href="../research.html">Research Lab</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf" download>CV</a>
       </nav>
       <button type="button" class="theme-btn" data-theme-toggle aria-label="Toggle reading theme" aria-pressed="false">◐</button>
       <button type="button" class="nav-toggle" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer">Menu</button>
@@ -33,11 +35,11 @@
 </header>
 <div class="mobile-drawer" id="mobile-drawer" data-mobile-drawer>
   <nav aria-label="Mobile navigation">
-    <a href="../index.html">Overview</a><a href="../work.html">Work</a><a href="../about.html">About</a><a href="../index.html#experience">Experience</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf">Curriculum Vitae (PDF)</a>
+    <a href="../index.html">Home</a><a href="../work.html">Projects</a><a href="../research.html">Research Lab</a><a href="../about.html">About</a><a href="../contact.html">Contact</a><a href="../assets/Henry_Okechi_CV.pdf" download>CV</a>
   </nav>
   <div class="mobile-drawer-foot">
     <span>enryvanie@gmail.com</span>
-    <span>t.me/enryvanie · @Vanieofweb3</span>
+    <span>github.com/hermes-nietzesch · t.me/enryvanie</span>
   </div>
 </div>
 
@@ -45,19 +47,19 @@
     
 <section class="band-obsidian page-header" style="padding-bottom:44px">
   <div class="container">
-    <a class="btn-link" href="../work.html" style="margin-bottom:28px;color:var(--champagne)">← Back to Selected Work</a>
-    <div class="eyebrow" style="display:flex">09 — MEDICAL TECHNOLOGY / AI</div>
+    <a class="btn-link" href="../work.html" style="margin-bottom:28px;color:var(--champagne)">← Back to Projects</a>
+    <div class="eyebrow" style="display:flex">01 — Primary Medical Technology · MEDICAL AI FRAMEWORK / OPEN SOURCE</div>
     <h1>MedForge AI<em>.</em></h1>
-    <p>A multi-screen React clinical learning prototype uniting generated study timetables, note ingestion flows, OSCE practice, MCQ views, and an AI mentor interface.</p>
+    <p>An open-source, offline-first, provider-independent medical education framework (v0.1.0-alpha.1) combining source-grounded knowledge processing, structured assessments, explainable adaptive learning, and reproducible evaluation.</p>
   </div>
 </section>
 
 <section class="band-obsidian" style="padding-bottom:clamp(52px,6vw,84px)">
   <div class="container">
     
-    <div class="case-hero-media" id="media-player">
-      <img src="../assets/images/art-medforge.jpg" alt="MedForge AI — A Clinical Learning Workspace Concept">
-      <div class="case-caption">CONCEPTUAL EDITORIAL PLATE · PROTOTYPE REPO — Editorial visualization representing MedForge AI&#x27;s clinical study workspace prototype (React/TypeScript codebase on GitHub).</div>
+    <div class="case-hero-media is-app-contain" id="media-player">
+      <img src="../assets/images/medforge/07-assessment-studio-results.png" alt="MedForge AI — Open-Source, Offline-First Medical Education Framework (v0.1.0-alpha.1)">
+      <div class="case-caption">GENUINE APPLICATION SCREENSHOT · @MEDFORGE/WEB + @MEDFORGE/API — Genuine local capture of MedForge AI Assessment Studio showing source-grounded MCQ results, verbatim document excerpts, and explicit Clinically Validated: No status.</div>
     </div>
 
   </div>
@@ -67,54 +69,77 @@
   <div class="container">
     <div class="case-layout">
       <div class="case-prose">
+        
+        <div class="notice-box">
+          <span class="notice-box-title">Validation Scope &amp; Limitations</span>
+          <p>Educational software prototype (v0.1.0-alpha.1) — NOT a medical device, clinical decision-support system, diagnostic tool, or treatment system. Not clinically validated (clinicallyValidated: false), zero external human medical-educator reviews completed (0/64 provisional cases; medicallyReviewed: false), human learning efficacy not established (humanLearningEfficacyProven: false), live AI provider benchmarks not run in offline CI, and single-instance in-memory server stores reset on restart. Never use for patient care or enter Protected Health Information (PHI).</p>
+        </div>
+
+
         <h2>Overview</h2>
-        <p>MedForge AI explores how clinical medical education can become more structured and personalized. The repository implements a multi-screen React, TypeScript, and Tailwind interface covering study planning, learning confidence analysis, OSCE drills, and mentor conversation views.</p>
+        <p>MedForge AI (v0.1.0-alpha.1, Apache 2.0) is a 13-workspace TypeScript monorepo built to address structural reliability failures in AI-assisted medical education. Every package, test suite (173 tests), developer example (45 offline scripts), evaluation runner (npm run evaluate), and the reference web/API demo execute completely offline with zero API keys and zero billable requests by default.</p>
 
         <h2>The Problem</h2>
-        <p>Medical students juggle dense lecture notes, ward rotations, MCQs, and practical OSCE stations across disconnected tools that rarely reflect clinical reasoning workflows.</p>
+        <p>AI medical education tools routinely suffer from four structural flaws: ungrounded outputs with fabricated citations, opaque black-box mastery scores that blur passive reading with tested recall or leak answer keys to browser clients, single-vendor API lock-in, and conflated validation claims that present passing software tests as clinical accuracy or learning efficacy.</p>
 
         <h2>Product Concept</h2>
-        <p>Design a unified clinical learning studio modeled on real MBBS preparation—bringing timetables, note review, confidence heatmaps, and AI mentor guidance under one roof.</p>
+        <p>Separate pure browser-safe contracts and deterministic educational engines from server-only PDF parsing, answer-key stores, learner stores, and opt-in AI vendor adapters—while embedding an explicit 11-level validation taxonomy directly into software outputs and reports.</p>
 
         <h2>Approach &amp; Implementation</h2>
-        <p>Built modular React + TypeScript + Tailwind CSS views with Vite to validate information architecture and multi-screen study journeys using illustrative clinical data.</p>
+        <p>Architected an npm workspaces monorepo with Zod contracts (@medforge/schemas), deterministic UTF-16 span &amp; SHA-256 provenance tracking with isolated pdfjs-dist workers (@medforge/knowledge, knowledge-server), server-held MCQ/SEQ/OSCE drafts and answer-key isolated learner attempts (@medforge/assessment, assessment-server), weighted Beta-Bernoulli mastery with explicit epistemic uncertainty and bounded SM-2 spacing (@medforge/adaptive, adaptive-server), server-only Anthropic/OpenAI/Gemini adapters behind AIOrchestrator hard deadlines (@medforge/providers, providers-server), reproducible offline evaluation (@medforge/evaluation), and Hono API + React 19 / Vite 8 / Tailwind v4 reference apps.</p>
 
         <h2>Key Features</h2>
         <ul class="editorial-list">
-          <li>Study dashboard and generated clinical timetable views</li><li>Handwritten-note and document-upload workflow concepts</li><li>High-yield notes, MCQ review, and OSCE preparation interfaces</li><li>AI mentor conversation view alongside confidence heatmaps and weekly learning insights</li>
+          <li>Source grounding &amp; provenance: deterministic UTF-16 span slicing, SHA-256 content hashing, isolated worker PDF ingestion, BM25 lexical retrieval, and fabricated-citation rejection</li><li>Explainable adaptive learning: weighted Beta-Bernoulli mastery with explicit epistemic uncertainty (±σ), null cold-start scores (never fake 0%), DAG prerequisite routing, 8-category gap detection, and bounded SM-2 spaced repetition</li><li>Assessment architecture &amp; security: source-grounded MCQ/SEQ/OSCE validation, seeded blueprints, server-only answer-key isolation, and examiner/author/learner role separation</li><li>Provider independence: credential-free MockAIProvider by default; server-only Anthropic, OpenAI, and Gemini adapters strictly blocked from browser bundles via Vite plugins, AST boundary tests, and CI bundle scans</li><li>Reproducible offline evaluation: 173 tests passing across 13 workspaces, 45 offline examples, 64 provisional multi-specialty cases, 10-category hallucination fixtures, and JSON/Markdown/CSV report generation with 0 billable requests</li>
         </ul>
 
         <h2>Challenges &amp; Decisions</h2>
-        <p>Prototyping the complete multi-screen study UX first with structured illustrative datasets allows rapid iteration with medical students before wiring live clinical LLM backends.</p>
+        <p>Enforced zero live AI calls by default (ENABLE_LIVE_AI=false), explicit null cold-start mastery, and an 11-level validation taxonomy so software verification can never be misread as medical accuracy or proven learning efficacy.</p>
 
         <h2>Outcome &amp; Current Status</h2>
-        <p>Public React/TypeScript interface prototype available on GitHub (live AI backend not yet connected).</p>
+        <p>Published open-source release v0.1.0-alpha.1 (Apache 2.0): 173 tests passing across 13 workspaces, 36/36 synthetic assessment quality checks, 33/33 adaptive invariant checks, 13/13 offline hallucination/sequencing checks, and synthetic BM25 retrieval benchmarks (Precision@3 37.5%, Recall@3 75%, MRR 68.75%, 100% zero-relevance true negative rate).</p>
 
         
+        <h2>Genuine Application Screenshots (v0.1.0-alpha.1 Offline Reference Demo)</h2>
+        <p>Captured directly from the running @medforge/web + @medforge/api prototype using synthetic educational data and zero live AI credentials.</p>
+        <div class="case-gallery is-app-contain"><figure>
+              <img src="../assets/images/medforge/05-feedback-recommendation-sm2.png" alt="Adaptive Learning Pathway — Weighted Beta-Bernoulli mastery (57% ±27%, insufficient), inline feedback, and SM-2 spaced repetition" loading="lazy">
+              <figcaption>Adaptive Learning Pathway — Weighted Beta-Bernoulli mastery (57% ±27%, insufficient), inline feedback, and SM-2 spaced repetition</figcaption>
+            </figure><figure>
+              <img src="../assets/images/medforge/06-lab-knowledge-ingestion-bm25.png" alt="Knowledge Engine — Offline BM25 lexical retrieval with verified excerpts and exact UTF-16 character offsets" loading="lazy">
+              <figcaption>Knowledge Engine — Offline BM25 lexical retrieval with verified excerpts and exact UTF-16 character offsets</figcaption>
+            </figure><figure>
+              <img src="../assets/images/medforge/08-ai-mentor-mock-demo.png" alt="Provider-Independent AI Mentor — Mock default alongside server-only Anthropic, Gemini, and OpenAI adapter indicators" loading="lazy">
+              <figcaption>Provider-Independent AI Mentor — Mock default alongside server-only Anthropic, Gemini, and OpenAI adapter indicators</figcaption>
+            </figure><figure>
+              <img src="../assets/images/medforge/02-foundation-first-pathway.png" alt="Foundation-First Prerequisite Routing — Explicit Unknown mastery (never fake 0%) and ±29% epistemic uncertainty" loading="lazy">
+              <figcaption>Foundation-First Prerequisite Routing — Explicit Unknown mastery (never fake 0%) and ±29% epistemic uncertainty</figcaption>
+            </figure></div>
+
       </div>
 
       <aside class="case-aside" aria-label="Project metadata">
         <dl>
+          <dt>Tier</dt>
+          <dd>Primary Medical Technology</dd>
           <dt>Status</dt>
-          <dd>Interface Prototype</dd>
-          <dt>Category</dt>
-          <dd>MEDICAL TECHNOLOGY / AI</dd>
+          <dd>v0.1.0-alpha.1 · Open Source (Apache 2.0)</dd>
           <dt>My Role</dt>
-          <dd>Clinical Product Concept &amp; Frontend Prototyping</dd>
+          <dd>Creator, Systems Architect &amp; Maintainer</dd>
           <dt>Year</dt>
           <dd>2026</dd>
           <dt>Technology Stack</dt>
-          <dd>React · TypeScript · Tailwind CSS · Vite · Clinical UX Prototyping</dd>
+          <dd>TypeScript Monorepo (13 Workspaces) · React 19 / Vite 8 · Hono API · Zod / Vitest · Anthropic / OpenAI / Gemini (Server-Only)</dd>
         </dl>
         <div class="case-aside-actions">
-          <a class="btn-primary" href="https://github.com/hermes-nietzesch/Medforge" target="_blank" rel="noopener noreferrer">View GitHub Repository ↗</a><a class="btn-link" href="../contact.html">Discuss a Similar Build <span class="arrow">→</span></a>
+          <a class="btn-primary" href="https://github.com/hermes-nietzesch/Medforge" target="_blank" rel="noopener noreferrer">View GitHub Repository (v0.1.0-alpha.1) ↗</a><a class="btn-link" href="https://github.com/hermes-nietzesch/Medforge/blob/main/RELEASE_NOTES.md" target="_blank" rel="noopener noreferrer">Read Release Notes ↗</a><a class="btn-link" href="https://github.com/hermes-nietzesch/Medforge/blob/main/docs/VALIDATION_LIMITATIONS.md" target="_blank" rel="noopener noreferrer">Validation Limitations ↗</a><a class="btn-link" href="../contact.html">Discuss Collaboration <span class="arrow">→</span></a>
         </div>
       </aside>
     </div>
 
     <div class="case-nav">
-      <a class="btn-link" href="hodos.html">← 08 Hodos</a>
-      <a class="btn-link" href="vitalpulse.html">10 VitalPulse →</a>
+      <a class="btn-link" href="web3-community-ops.html">← 14 Web3 Community Operations</a>
+      <a class="btn-link" href="mcq-recall.html">02 MedFlash →</a>
     </div>
   </div>
 </section>
@@ -126,9 +151,9 @@
     
     <div class="closing-spread reveal">
       <div>
-        <div class="eyebrow">Contact</div>
-        <h2 class="closing-headline">Have something ambitious <em>in mind?</em></h2>
-        <p class="closing-copy">I'm open to thoughtful collaborations, remote roles, and meaningful challenges across AI, healthcare, product engineering, and Web3 ecosystems.</p>
+        <div class="eyebrow">07 · Collaboration &amp; Contact</div>
+        <h2 class="closing-headline">Let's build reliable <em>medical &amp; AI systems.</em></h2>
+        <p class="closing-copy">Open to medical AI evaluation and training roles, open-source clinical education research collaborations, and thoughtful engineering teams working at the intersection of medicine, AI, and human-computer interaction.</p>
         <div class="oversized-email-wrap">
           <a class="oversized-email" href="mailto:enryvanie@gmail.com">enryvanie@gmail.com</a>
           <button type="button" class="btn-primary" data-copy-email>Copy Email Address</button>
@@ -147,21 +172,21 @@
           </div>
         </dl>
         <nav class="closing-dir-list" aria-label="Direct contact channels">
-          <a class="closing-dir-row" href="https://t.me/enryvanie" target="_blank" rel="noopener noreferrer">
-            <span>Telegram (@enryvanie)</span>
-            <span>Direct Message ↗</span>
+          <a class="closing-dir-row" href="https://github.com/hermes-nietzesch" target="_blank" rel="noopener noreferrer">
+            <span>GitHub (hermes-nietzesch)</span>
+            <span>Repositories ↗</span>
           </a>
           <a class="closing-dir-row" href="https://www.linkedin.com/in/henry-okechi-b20283422" target="_blank" rel="noopener noreferrer">
             <span>LinkedIn</span>
             <span>Profile ↗</span>
           </a>
+          <a class="closing-dir-row" href="https://t.me/enryvanie" target="_blank" rel="noopener noreferrer">
+            <span>Telegram (@enryvanie)</span>
+            <span>Direct Message ↗</span>
+          </a>
           <a class="closing-dir-row" href="https://x.com/Vanieofweb3" target="_blank" rel="noopener noreferrer">
             <span>X (@Vanieofweb3)</span>
-            <span>Social ↗</span>
-          </a>
-          <a class="closing-dir-row" href="https://github.com/hermes-nietzesch" target="_blank" rel="noopener noreferrer">
-            <span>GitHub (hermes-nietzesch)</span>
-            <span>Repositories ↗</span>
+            <span>Updates ↗</span>
           </a>
           <a class="closing-dir-row" href="../assets/Henry_Okechi_CV.pdf" download>
             <span>Curriculum Vitae (PDF)</span>
@@ -176,7 +201,7 @@
     </div>
 
     <div class="site-footer-bar">
-      <span>© <span data-year>2026</span> Henry Okechi — Medicine, AI, Product &amp; Web3</span>
+      <span>© <span data-year>2026</span> Henry Okechi — Physician &amp; AI Systems Builder</span>
       <span>Nigeria · Remote Worldwide (UTC+1)</span>
     </div>
   </div>
