@@ -106,7 +106,7 @@ EXPERIENCE = [
         "Founder & Partnerships Lead",
         "Irysnameservice · HERMES ALPHA ZONE · Gem Jungle",
         "Founded Irysnameservice on Irys and led Web3 partnerships across 75K+ combined community reach (CV).",
-        "Founded Irysnameservice (documented in CV as reaching #1 dApp in the Irys ecosystem) with EVM/Solana wallets, mutable-reference transfers, and interactive flashcards; operated HERMES ALPHA ZONE and Gem Jungle (CV documents 50+ paid crypto campaigns and 75K+ combined reach).",
+        "Founded Irysnameservice on the Irys blockchain with EVM/Solana wallets, mutable-reference ownership transfers, verifiable certificates, and interactive flashcards; operated HERMES ALPHA ZONE and Gem Jungle (50+ paid crypto campaigns and 75K+ combined reach).",
     ),
     (
         "2021 — 2026",

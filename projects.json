@@ -515,7 +515,7 @@
     ],
     "stack": ["Irys Datachain", "EVM & Solana Wallets", "Mutable References", "GraphQL", "Ecosystem Growth"],
     "decisions": "Pairing functional domain transfers with shareable Ownership Certificates and flashcards turned one-off mints into ongoing ecosystem education.",
-    "outcome": "Documented in CV as becoming the #1 dApp in the Irys ecosystem; 1-minute demo video and four genuine UI captures are preserved on this page.",
+    "outcome": "Shipped .irys domain minting, EVM/Solana wallet onboarding, mutable-reference ownership transfers, verifiable ownership certificates, and educational flashcards; 1-minute demo video and four genuine UI captures are preserved on this page.",
     "links": [],
     "video_reel": [
       {
