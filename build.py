@@ -30,14 +30,14 @@ CAPABILITIES = [
     (
         "01",
         "Medical AI & Clinical Systems",
-        "Applying medical training to source-grounded medical education software, clinical LLM evaluation, hallucination screening, and explicit validation taxonomy design.",
-        "MedForge AI (v0.1.0-alpha.1) · Clinical Evaluation · Source Provenance · RLHF · MedFlash",
+        "Applying medical training (MBBS) to source-grounded medical education software, deterministic citation and hallucination checks, and explicit validation taxonomy design.",
+        "MedForge AI (v0.1.0-alpha.1) · Source Provenance · Offline Software Evaluation · MedFlash",
     ),
     (
         "02",
-        "AI Architecture & Reproducible Evaluation",
-        "Designing provider-independent AI orchestration, offline reproducible evaluation suites, multi-modal annotation QA, and custom GPU model training on Runpod.",
-        "Anthropic / OpenAI / Gemini Adapters · Offline Benchmarks · Runpod LoRA · Appen QA",
+        "AI Architecture, Evaluation & Data QA",
+        "Designing provider-independent AI orchestration, reproducible offline evaluation suites, independent custom GPU LoRA training (Runpod), and multi-modal ML data annotation (Appen).",
+        "Anthropic / OpenAI / Gemini Adapters · Offline Benchmarks · Runpod LoRA · Appen Data QA",
     ),
     (
         "03",
@@ -71,35 +71,28 @@ EXPERIENCE = [
         "Creator & Maintainer — MedForge AI",
         "Open Source (Apache 2.0 · v0.1.0-alpha.1)",
         "Architected a 13-workspace, offline-first, provider-independent medical education framework with 173 automated tests and reproducible offline evaluation.",
-        "Architected and released MedForge AI v0.1.0-alpha.1 (Apache 2.0): a 13-workspace TypeScript monorepo separating source-grounded knowledge processing, answer-key isolated assessments, explainable Beta-Bernoulli adaptive learning, server-only Anthropic/OpenAI/Gemini adapters, and reproducible offline evaluation (173 tests passing, 0 billable calls by default).",
-    ),
-    (
-        "2026",
-        "AI Model Trainer",
-        "Runpod (GPU Infrastructure)",
-        "Trained custom character-consistency LoRA checkpoints (azarun_god_v1) on Runpod GPUs and ran iterative dataset and output evaluations.",
-        "Trained custom AI character-consistency LoRA models (azarun_god_v1) on Runpod GPUs; ran iterative training experiments, evaluated checkpoint outputs, and refined datasets and prompts to maintain visual continuity across shots.",
+        "Architected and released MedForge AI v0.1.0-alpha.1 (Apache 2.0): a 13-workspace TypeScript monorepo separating source-grounded knowledge processing, answer-key isolated assessments, explainable Beta-Bernoulli adaptive learning, server-only Anthropic/OpenAI/Gemini adapters, and reproducible offline evaluation (173 tests passing, 0 billable calls by default; not clinically validated, 0/64 independent educator reviews).",
     ),
     (
         "2026 — Present",
-        "AI Systems & Product Builder",
-        "Independent",
-        "Designed and deployed MedFlash, Project Mucci (Firebase RBAC + Vitest), Hodos (Anthropic API), and three playable 3D browser games.",
+        "Independent AI Systems & Software Builder",
+        "Independent Projects (MedFlash, Project Mucci, Hodos, Browser Games)",
+        "Built and deployed MedFlash, Project Mucci (Firebase RBAC + Vitest), Hodos (Anthropic API), and three playable 3D browser games.",
         "Built and shipped medical education tools, full-stack web platforms, and mobile-first 3D browser games including MedFlash (Netlify), Project Mucci (Firebase + Vitest), Hodos (Anthropic API + Netlify Functions), Kasala (Cloudflare Workers), Wayo, and Naija Undead.",
     ),
     (
         "2026 — Present",
-        "AI & Content Specialist",
-        "Kling AI",
-        "Directed and produced the Azarun AI cinematic trailer across Kling AI, Seedance, Gemini, and GPT.",
-        "Created an AI-generated cinematic trailer introducing Azarun, an African mythological hero—leading prompt architecture, shot planning, and visual iteration across Kling AI, Seedance, Gemini, and GPT.",
+        "Independent Generative AI & LoRA Training Projects",
+        "Independent (Runpod GPU, Kling AI, Seedance, Gemini, ChatGPT)",
+        "Trained custom character-consistency LoRA checkpoints (azarun_god_v1) on Runpod GPUs and produced the Azarun trailer using Kling AI and Seedance.",
+        "Independent applied media project (Azarun): trained custom character-consistency LoRA checkpoints (azarun_god_v1) using Runpod GPU infrastructure, evaluated checkpoint outputs qualitatively, and produced multi-shot trailer sequences using Kling AI, Seedance, Gemini, and ChatGPT.",
     ),
     (
         "2019 — 2021",
-        "AI Data Annotator",
+        "AI Data Annotator (Remote Contractor)",
         "Appen",
-        "Annotated and evaluated multi-modal text, image, and audio ML datasets under detailed, evolving quality rubrics.",
-        "Annotated and labeled text, image, and audio datasets for machine-learning pipelines—executing categorization, relevance rating, and content evaluation under evolving quality benchmarks.",
+        "Annotated and evaluated multi-modal text, image, and audio ML datasets under detailed, evolving quality guidelines.",
+        "Annotated and labeled text, image, and audio datasets for machine-learning pipelines as a remote contractor—executing categorization, relevance rating, and content evaluation under evolving quality benchmarks (general ML data annotation, distinct from formal clinical LLM evaluation).",
     ),
     (
         "2018 — 2024",
@@ -119,7 +112,7 @@ EXPERIENCE = [
         "2021 — 2026",
         "Community, Advisory & Technical Comms",
         "DTCSI Academy · Cointracts · Beraskool · Webacy · DeGods · Pudgy Penguins",
-        "Technical Web3 communications, account sales, advisory, and high-traffic community trust & safety operations.",
+        "Technical communications, partner account sales, advisory, and high-traffic community trust & safety operations.",
         "Content Writer & Community Comms at DTCSI Academy (2021–2026); Ambassador & Account Sales at Cointracts (2025–2026); Product Marketer & Growth at Beraskool (2025–2026); Project & Content Advisor at Webacy (2024–2025); Project Manager at Anavrin DAO (2022–2023); Community Manager for DeGods, Pudgy Penguins, Beraskool, and Primates (2021–2025).",
     ),
 ]
@@ -249,8 +242,12 @@ def closing_contact_band(prefix: str = "", include_cta_block: bool = True) -> st
 """
 
 
-def page_shell(active: str, title: str, description: str, body: str, prefix: str = "", light_top: bool = False, include_closing_cta: bool = True) -> str:
+SITE_URL = "https://henryokechi.netlify.app"
+
+
+def page_shell(active: str, title: str, description: str, body: str, prefix: str = "", light_top: bool = False, include_closing_cta: bool = True, canonical_path: str = "") -> str:
     full_title = title if "Henry Okechi" in title else f"{title} — Henry Okechi"
+    canon_url = f"{SITE_URL}/{canonical_path.lstrip('/')}" if canonical_path else f"{SITE_URL}/"
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -258,6 +255,8 @@ def page_shell(active: str, title: str, description: str, body: str, prefix: str
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#10131A">
   <meta name="description" content="{e(description)}">
+  <link rel="canonical" href="{e(canon_url)}">
+  <meta property="og:url" content="{e(canon_url)}">
   <meta property="og:title" content="{e(full_title)}">
   <meta property="og:description" content="{e(description)}">
   <meta property="og:type" content="website">
@@ -452,7 +451,7 @@ home_body = f"""
     <div class="hero-bottom hero-stagger-4">
       <div class="hero-stat">
         <small>Clinical Foundation</small>
-        <span>MBBS · Licensed Medical Doctor</span>
+        <span>Medical Doctor (MBBS)</span>
       </div>
       <div class="hero-stat">
         <small>Flagship Framework</small>
@@ -559,7 +558,7 @@ home_body = f"""
           <h3>Bachelor of Medicine, Bachelor of Surgery</h3>
           <span>Ebonyi State University College of Health Sciences</span>
         </div>
-        <p class="timeline-desc">Licensed medical doctor (MBBS) providing the clinical foundation for medical AI evaluation, healthcare UX, and educational system design. Additional technical certifications: IBM Watson AI, Google IT Support, IT Security.</p>
+        <p class="timeline-desc">Medical Doctor (MBBS) providing the clinical foundation for medical education systems, healthcare UX, and reproducible evaluation design. Technical certifications: IBM Watson AI, Google IT Support, IT Security.</p>
       </div>
       {''.join(f'''
       <div class="timeline-row reveal">
@@ -570,7 +569,7 @@ home_body = f"""
         </div>
         <p class="timeline-desc">{e(short_desc)}</p>
       </div>
-      ''' for dates, role, org, short_desc, _full in EXPERIENCE[:6])}
+      ''' for dates, role, org, short_desc, _full in EXPERIENCE[:5])}
     </div>
   </div>
 </section>
@@ -626,9 +625,10 @@ home_body = f"""
     page_shell(
         "home",
         "Henry Okechi — Physician & AI Systems Builder",
-        "Portfolio of Dr. Henry Okechi (MBBS): Physician & AI Systems Builder creating source-grounded medical AI frameworks, offline evaluation architectures, and interactive software.",
+        "Portfolio of Dr. Henry Okechi, Medical Doctor (MBBS) and Physician & AI Systems Builder creating source-grounded medical education AI frameworks, offline evaluation architectures, and interactive software.",
         home_body,
         light_top=False,
+        canonical_path="",
     ),
     encoding="utf-8",
 )
@@ -690,6 +690,7 @@ work_body = f"""
         "Categorized catalogue of medical AI systems, research tracks, applied engineering, and previous ventures by Henry Okechi.",
         work_body,
         light_top=False,
+        canonical_path="work.html",
     ),
     encoding="utf-8",
 )
@@ -785,6 +786,7 @@ research_body = f"""
         "Structured research notes, methodologies, technical architectures, verified offline results, and explicit limitations by Henry Okechi.",
         research_body,
         light_top=False,
+        canonical_path="research.html",
     ),
     encoding="utf-8",
 )
@@ -811,7 +813,7 @@ about_body = f"""
       <dl class="about-facts">
         <div><dt>Name</dt><dd>Dr. Henry Okechi</dd></div>
         <div><dt>Identity</dt><dd>Physician &amp; AI Builder</dd></div>
-        <div><dt>Degree</dt><dd>MBBS · Licensed MD</dd></div>
+        <div><dt>Qualification</dt><dd>Medical Doctor (MBBS)</dd></div>
         <div><dt>Location</dt><dd>Nigeria (Remote · UTC+1)</dd></div>
         <div><dt>Languages</dt><dd>EN · RU (B1) · FR (A2)</dd></div>
         <div><dt>Direct</dt><dd><a href="mailto:enryvanie@gmail.com">enryvanie@gmail.com</a></dd></div>
@@ -826,7 +828,7 @@ about_body = f"""
     <div class="intro-prose">
       <div class="eyebrow">Background</div>
       <h2 class="section-title" style="margin-bottom:28px">Clinical rigor applied to <em>AI software architecture.</em></h2>
-      <p>I completed my Bachelor of Medicine, Bachelor of Surgery (MBBS) at Ebonyi State University College of Health Sciences and am a licensed medical doctor. Medical training shapes how I approach artificial intelligence: accuracy cannot be hand-waved, provenance must be inspectable, and software verification must never be conflated with clinical validation.</p>
+      <p>I am a Medical Doctor (MBBS), graduate of Ebonyi State University College of Health Sciences. Medical training shapes how I approach artificial intelligence: accuracy cannot be hand-waved, provenance must be inspectable, and software verification must never be conflated with clinical validation.</p>
       <p>That principle anchors my flagship open-source project, <strong>MedForge AI (v0.1.0-alpha.1)</strong>—a 13-workspace, offline-first, provider-independent medical education framework emphasizing source grounding, answer-key isolation, explainable Beta-Bernoulli mastery estimation, and reproducible evaluation.</p>
       <p>Alongside medical technology, my background includes custom GPU model training on Runpod, AI data annotation and evaluation at Appen, six years of economics and finance scriptwriting for Savvy Economist, full-stack web and 3D game development, and earlier Web3 product founding and community leadership. Across every domain, the objective remains consistent: clear reasoning, honest limitations, and working software.</p>
 
@@ -838,7 +840,7 @@ about_body = f"""
             <h3>Bachelor of Medicine, Bachelor of Surgery</h3>
             <span>Ebonyi State University College of Health Sciences</span>
           </div>
-          <p class="timeline-desc">Licensed medical doctor (MBBS).</p>
+          <p class="timeline-desc">Medical Doctor (MBBS).</p>
         </div>
         <div class="timeline-row">
           <span class="timeline-date">2020</span>
@@ -893,9 +895,10 @@ about_body = f"""
     page_shell(
         "about",
         "About",
-        "Clinical foundation, MedForge AI architecture, AI training, and complete professional experience of Dr. Henry Okechi (MBBS).",
+        "Clinical foundation as a Medical Doctor (MBBS), MedForge AI architecture, independent AI projects, and professional experience of Dr. Henry Okechi.",
         about_body,
         light_top=False,
+        canonical_path="about.html",
     ),
     encoding="utf-8",
 )
@@ -986,6 +989,7 @@ contact_body = f"""
         contact_body,
         light_top=False,
         include_closing_cta=False,
+        canonical_path="contact.html",
     ),
     encoding="utf-8",
 )
@@ -1174,6 +1178,7 @@ for idx, p in enumerate(PROJECTS):
             case_body,
             prefix="../",
             light_top=False,
+            canonical_path=f"projects/{p['slug']}.html",
         ),
         encoding="utf-8",
     )

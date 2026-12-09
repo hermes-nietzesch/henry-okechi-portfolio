@@ -235,7 +235,7 @@
     "overview": "Azarun is a generative visual storytelling and applied model-training project introducing an African mythological hero. Developed across Kling AI, Seedance, Gemini, and ChatGPT—and anchored by custom character-consistency LoRA weights trained on Runpod GPU infrastructure—it examines how custom training stabilizes visual continuity across multi-shot AI cinema.",
     "problem": "Generative video workflows frequently break continuity across edits as facial features, anatomy, and wardrobe morph from shot to shot.",
     "concept": "Lock protagonist identity via custom Runpod GPU LoRA weights first, establish cohesive worldbuilding keyframes, and direct controlled motion sequences across video models.",
-    "role": "AI & Content Specialist, Model Trainer (Runpod) & Creative Production",
+    "role": "Independent Creator — Custom LoRA Training (Runpod GPU), Prompt Direction (Kling AI & Seedance)",
     "approach": "Curated multi-angle character datasets, trained iterative LoRA checkpoints (azarun_god_v1) on Runpod GPU infrastructure, evaluated checkpoint outputs qualitatively, and orchestrated motion generation across Kling AI and Seedance.",
     "features": [
       "Custom character-consistency LoRA training (azarun_god_v1) and checkpoint evaluation on Runpod GPUs",
